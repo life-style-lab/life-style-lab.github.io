@@ -89,9 +89,19 @@
   {"slug": "monitor-refresh-rate-office", "title": "仕事用モニターのリフレッシュレート｜60Hzと100Hz以上の違い", "category": "monitor", "status": "done"},
   {"slug": "laptop-battery-care", "title": "ノートPCのバッテリーを長持ちさせる使い方｜つなぎっぱなし充電の注意", "category": "productivity", "status": "done"},
   {"slug": "bedroom-home-office", "title": "寝室で在宅ワークするコツ｜睡眠の場所と仕事の場所を分ける工夫", "category": "health", "status": "done"},
-  {"slug": "indoor-shoes-home-office", "title": "在宅ワークの室内履き｜足元の冷えと立ち作業の疲れ対策", "category": "health", "status": "todo"},
+  {"slug": "indoor-shoes-home-office", "title": "在宅ワークの室内履き｜足元の冷えと立ち作業の疲れ対策", "category": "health", "status": "done"},
   {"slug": "webcam-privacy-cover", "title": "Webカメラとマイクのプライバシー対策｜カバーとオフの確認", "category": "productivity", "status": "todo"},
   {"slug": "wired-lan-home-office", "title": "有線LANでWeb会議を安定させる｜ケーブルとアダプタの選び方", "category": "productivity", "status": "todo"},
   {"slug": "desk-top-material", "title": "デスク天板の素材の選び方｜メラミン・天然木・ガラスの違い", "category": "desk", "status": "todo"},
-  {"slug": "lap-desk-sofa-work", "title": "ソファで作業するときの姿勢｜ラップデスクの選び方と注意点", "category": "desk", "status": "todo"}
+  {"slug": "lap-desk-sofa-work", "title": "ソファで作業するときの姿勢｜ラップデスクの選び方と注意点", "category": "desk", "status": "todo"},
+  {"slug": "desk-chair-for-short-people", "title": "小柄な人のデスクと椅子の合わせ方｜足が床につかないときの対策", "category": "desk", "status": "todo"},
+  {"slug": "monitor-glasses-distance", "title": "メガネ・遠近両用でモニターが見にくいとき｜画面の距離と高さの調整", "category": "monitor", "status": "todo"},
+  {"slug": "keyboard-tray-under-desk", "title": "キーボードスライダーの選び方｜机が高いときの後付け対策", "category": "desk", "status": "todo"},
+  {"slug": "document-scanner-paperless", "title": "書類のペーパーレス化｜ドキュメントスキャナーの選び方", "category": "productivity", "status": "todo"},
+  {"slug": "winter-dry-eyes-home-office", "title": "冬の乾燥と目の疲れ｜加湿と画面設定でできる対策", "category": "health", "status": "todo"},
+  {"slug": "headphone-stand-desk-hook", "title": "ヘッドホンスタンド・デスクフックの選び方｜机まわりの定位置づくり", "category": "productivity", "status": "todo"},
+  {"slug": "bluetooth-earbuds-meetings-latency", "title": "ワイヤレスイヤホンでWeb会議｜マイク品質と接続の注意点", "category": "audio", "status": "todo"},
+  {"slug": "second-hand-office-chair", "title": "中古オフィスチェアを選ぶときのチェックポイント", "category": "desk", "status": "todo"},
+  {"slug": "desk-fan-summer", "title": "デスクファンの選び方｜在宅ワークの暑さ対策と置き場所", "category": "productivity", "status": "todo"},
+  {"slug": "password-manager-remote-work", "title": "在宅ワークのパスワード管理｜使い回しを防ぐ方法", "category": "productivity", "status": "todo"}
 ]
