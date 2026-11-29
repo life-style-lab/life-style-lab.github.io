@@ -91,7 +91,7 @@
   {"slug": "bedroom-home-office", "title": "寝室で在宅ワークするコツ｜睡眠の場所と仕事の場所を分ける工夫", "category": "health", "status": "done"},
   {"slug": "indoor-shoes-home-office", "title": "在宅ワークの室内履き｜足元の冷えと立ち作業の疲れ対策", "category": "health", "status": "done"},
   {"slug": "webcam-privacy-cover", "title": "Webカメラとマイクのプライバシー対策｜カバーとオフの確認", "category": "productivity", "status": "done"},
-  {"slug": "wired-lan-home-office", "title": "有線LANでWeb会議を安定させる｜ケーブルとアダプタの選び方", "category": "productivity", "status": "todo"},
+  {"slug": "wired-lan-home-office", "title": "有線LANでWeb会議を安定させる｜ケーブルとアダプタの選び方", "category": "productivity", "status": "done"},
   {"slug": "desk-top-material", "title": "デスク天板の素材の選び方｜メラミン・天然木・ガラスの違い", "category": "desk", "status": "todo"},
   {"slug": "lap-desk-sofa-work", "title": "ソファで作業するときの姿勢｜ラップデスクの選び方と注意点", "category": "desk", "status": "todo"},
   {"slug": "desk-chair-for-short-people", "title": "小柄な人のデスクと椅子の合わせ方｜足が床につかないときの対策", "category": "desk", "status": "todo"},
