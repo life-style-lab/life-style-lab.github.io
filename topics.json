@@ -99,9 +99,19 @@
   {"slug": "keyboard-tray-under-desk", "title": "キーボードスライダーの選び方｜机が高いときの後付け対策", "category": "desk", "status": "done"},
   {"slug": "document-scanner-paperless", "title": "書類のペーパーレス化｜ドキュメントスキャナーの選び方", "category": "productivity", "status": "done"},
   {"slug": "winter-dry-eyes-home-office", "title": "冬の乾燥と目の疲れ｜加湿と画面設定でできる対策", "category": "health", "status": "done"},
-  {"slug": "headphone-stand-desk-hook", "title": "ヘッドホンスタンド・デスクフックの選び方｜机まわりの定位置づくり", "category": "productivity", "status": "todo"},
+  {"slug": "headphone-stand-desk-hook", "title": "ヘッドホンスタンド・デスクフックの選び方｜机まわりの定位置づくり", "category": "productivity", "status": "done"},
   {"slug": "bluetooth-earbuds-meetings-latency", "title": "ワイヤレスイヤホンでWeb会議｜マイク品質と接続の注意点", "category": "audio", "status": "todo"},
   {"slug": "second-hand-office-chair", "title": "中古オフィスチェアを選ぶときのチェックポイント", "category": "desk", "status": "todo"},
   {"slug": "desk-fan-summer", "title": "デスクファンの選び方｜在宅ワークの暑さ対策と置き場所", "category": "productivity", "status": "todo"},
-  {"slug": "password-manager-remote-work", "title": "在宅ワークのパスワード管理｜使い回しを防ぐ方法", "category": "productivity", "status": "todo"}
+  {"slug": "password-manager-remote-work", "title": "在宅ワークのパスワード管理｜使い回しを防ぐ方法", "category": "productivity", "status": "todo"},
+  {"slug": "eye-level-tablet-stand", "title": "タブレットスタンドの選び方｜資料閲覧とメモ用の角度と高さ", "category": "monitor", "status": "todo"},
+  {"slug": "mechanical-keyboard-switches", "title": "メカニカルキーボードの軸の違い｜仕事向けの打鍵感と音", "category": "productivity", "status": "todo"},
+  {"slug": "desk-clock-time-management", "title": "卓上時計・タイマーの選び方｜在宅ワークの時間管理", "category": "productivity", "status": "todo"},
+  {"slug": "cooling-mat-summer-chair", "title": "夏の椅子の蒸れ対策｜メッシュ座面とクッションの選び方", "category": "health", "status": "todo"},
+  {"slug": "home-office-fire-safety", "title": "在宅ワーク部屋の防火対策｜タコ足配線とホコリの確認", "category": "productivity", "status": "todo"},
+  {"slug": "privacy-filter-screen", "title": "のぞき見防止フィルターの選び方｜カフェ・自宅での画面保護", "category": "monitor", "status": "todo"},
+  {"slug": "under-shelf-light-led", "title": "棚下ライト・バーライトの選び方｜手元を照らす後付け照明", "category": "lighting", "status": "todo"},
+  {"slug": "desk-for-two-people", "title": "2人で使う在宅ワークデスク｜幅と配置、音の対策", "category": "desk", "status": "todo"},
+  {"slug": "posture-camera-check", "title": "自分の姿勢を確認する方法｜Webカメラと写真でのセルフチェック", "category": "health", "status": "todo"},
+  {"slug": "chair-caster-replace", "title": "椅子のキャスター交換｜床に合うキャスターの選び方", "category": "desk", "status": "todo"}
 ]
