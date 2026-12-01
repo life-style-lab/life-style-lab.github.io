@@ -109,9 +109,19 @@
   {"slug": "desk-clock-time-management", "title": "卓上時計・タイマーの選び方｜在宅ワークの時間管理", "category": "productivity", "status": "done"},
   {"slug": "cooling-mat-summer-chair", "title": "夏の椅子の蒸れ対策｜メッシュ座面とクッションの選び方", "category": "health", "status": "done"},
   {"slug": "home-office-fire-safety", "title": "在宅ワーク部屋の防火対策｜タコ足配線とホコリの確認", "category": "productivity", "status": "done"},
-  {"slug": "privacy-filter-screen", "title": "のぞき見防止フィルターの選び方｜カフェ・自宅での画面保護", "category": "monitor", "status": "todo"},
+  {"slug": "privacy-filter-screen", "title": "のぞき見防止フィルターの選び方｜カフェ・自宅での画面保護", "category": "monitor", "status": "done"},
   {"slug": "under-shelf-light-led", "title": "棚下ライト・バーライトの選び方｜手元を照らす後付け照明", "category": "lighting", "status": "todo"},
   {"slug": "desk-for-two-people", "title": "2人で使う在宅ワークデスク｜幅と配置、音の対策", "category": "desk", "status": "todo"},
   {"slug": "posture-camera-check", "title": "自分の姿勢を確認する方法｜Webカメラと写真でのセルフチェック", "category": "health", "status": "todo"},
-  {"slug": "chair-caster-replace", "title": "椅子のキャスター交換｜床に合うキャスターの選び方", "category": "desk", "status": "todo"}
+  {"slug": "chair-caster-replace", "title": "椅子のキャスター交換｜床に合うキャスターの選び方", "category": "desk", "status": "todo"},
+  {"slug": "silent-mouse-clicks", "title": "静音マウスの選び方｜クリック音を抑えて会議・夜作業に", "category": "productivity", "status": "todo"},
+  {"slug": "numeric-keypad-tenkey", "title": "テンキーは必要？｜テンキーレスと外付けテンキーの選び方", "category": "productivity", "status": "todo"},
+  {"slug": "desk-partition-screen", "title": "リビングで集中する仕切り方｜デスクパーテーションの選び方", "category": "desk", "status": "todo"},
+  {"slug": "aircon-draft-desk", "title": "エアコンの風が当たる席の対策｜机の位置と風よけの工夫", "category": "health", "status": "todo"},
+  {"slug": "fingerprint-reader-login", "title": "指紋認証リーダーの選び方｜在宅PCのログインを安全・簡単に", "category": "productivity", "status": "todo"},
+  {"slug": "chair-headrest-needed", "title": "オフィスチェアのヘッドレストは必要？｜合う高さと使い方", "category": "desk", "status": "todo"},
+  {"slug": "hdmi-displayport-cable", "title": "HDMI・DisplayPortケーブルの選び方｜規格と長さの目安", "category": "monitor", "status": "todo"},
+  {"slug": "whiteboard-home-office", "title": "在宅ワークのホワイトボード活用｜サイズと置き場所の選び方", "category": "productivity", "status": "todo"},
+  {"slug": "balance-ball-chair", "title": "バランスボールは椅子の代わりになる？｜使い方と注意点", "category": "health", "status": "todo"},
+  {"slug": "desk-for-tall-people", "title": "背が高い人の机と椅子の選び方｜高さと奥行きの目安", "category": "desk", "status": "todo"}
 ]
