@@ -119,9 +119,19 @@
   {"slug": "desk-partition-screen", "title": "リビングで集中する仕切り方｜デスクパーテーションの選び方", "category": "desk", "status": "done"},
   {"slug": "aircon-draft-desk", "title": "エアコンの風が当たる席の対策｜机の位置と風よけの工夫", "category": "health", "status": "done"},
   {"slug": "fingerprint-reader-login", "title": "指紋認証リーダーの選び方｜在宅PCのログインを安全・簡単に", "category": "productivity", "status": "done"},
-  {"slug": "chair-headrest-needed", "title": "オフィスチェアのヘッドレストは必要？｜合う高さと使い方", "category": "desk", "status": "todo"},
+  {"slug": "chair-headrest-needed", "title": "オフィスチェアのヘッドレストは必要？｜合う高さと使い方", "category": "desk", "status": "done"},
   {"slug": "hdmi-displayport-cable", "title": "HDMI・DisplayPortケーブルの選び方｜規格と長さの目安", "category": "monitor", "status": "todo"},
   {"slug": "whiteboard-home-office", "title": "在宅ワークのホワイトボード活用｜サイズと置き場所の選び方", "category": "productivity", "status": "todo"},
   {"slug": "balance-ball-chair", "title": "バランスボールは椅子の代わりになる？｜使い方と注意点", "category": "health", "status": "todo"},
-  {"slug": "desk-for-tall-people", "title": "背が高い人の机と椅子の選び方｜高さと奥行きの目安", "category": "desk", "status": "todo"}
+  {"slug": "desk-for-tall-people", "title": "背が高い人の机と椅子の選び方｜高さと奥行きの目安", "category": "desk", "status": "todo"},
+  {"slug": "shredder-home-office", "title": "家庭用シュレッダーの選び方｜細断方式と在宅ワークの書類処分", "category": "productivity", "status": "todo"},
+  {"slug": "desk-hutch-shelf", "title": "デスク上の棚（デスクシェルフ）の選び方｜モニター周りの収納", "category": "desk", "status": "todo"},
+  {"slug": "kneeling-chair", "title": "膝をつく椅子（バランスチェア）は在宅ワークに向く？｜特徴と注意点", "category": "health", "status": "todo"},
+  {"slug": "smart-plug-home-office", "title": "スマートプラグで在宅ワークの電源管理｜消し忘れ防止と使い方", "category": "productivity", "status": "todo"},
+  {"slug": "document-camera-meetings", "title": "書画カメラの選び方｜Web会議で手元の資料を映す方法", "category": "productivity", "status": "todo"},
+  {"slug": "backup-internet-line", "title": "在宅ワークの予備回線｜テザリングとモバイルルーターの備え方", "category": "productivity", "status": "todo"},
+  {"slug": "desk-legroom-space", "title": "机の下の足元スペース｜膝が当たらない高さと奥行きの目安", "category": "desk", "status": "todo"},
+  {"slug": "telework-booth-room", "title": "室内用テレワークブースは必要？｜サイズ・換気・音の確認点", "category": "desk", "status": "todo"},
+  {"slug": "e-ink-monitor", "title": "E Inkモニターは目に優しい？｜電子ペーパー画面の特徴と向く作業", "category": "monitor", "status": "todo"},
+  {"slug": "wireless-charger-desk", "title": "デスクのワイヤレス充電器の選び方｜置き場所と対応規格", "category": "productivity", "status": "todo"}
 ]
