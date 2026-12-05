@@ -137,7 +137,7 @@
   {"slug": "pc-fan-noise", "title": "パソコンの動作音を静かにする方法｜ファン音の原因と置き場所", "category": "productivity", "status": "done"},
   {"slug": "l-shaped-desk", "title": "L字デスクの選び方｜部屋の角を使う配置とサイズの目安", "category": "desk", "status": "done"},
   {"slug": "laptop-specs-remote-work", "title": "在宅ワーク用ノートPCのスペックの選び方｜メモリ・画面・端子", "category": "productivity", "status": "done"},
-  {"slug": "coworking-space-vs-home", "title": "コワーキングスペースと自宅の使い分け｜在宅ワークの気分転換", "category": "productivity", "status": "todo"},
+  {"slug": "coworking-space-vs-home", "title": "コワーキングスペースと自宅の使い分け｜在宅ワークの気分転換", "category": "productivity", "status": "done"},
   {"slug": "web-meeting-fatigue", "title": "Web会議疲れを減らす工夫｜画面・自分の映像・休憩の見直し", "category": "health", "status": "todo"},
   {"slug": "pen-tablet-for-work", "title": "ペンタブレットは在宅ワークに必要？｜図や手書きを使う仕事の選び方", "category": "productivity", "status": "todo"},
   {"slug": "cold-hands-typing", "title": "冬のタイピングで手が冷えるときの対策｜室温と手元の温め方", "category": "health", "status": "todo"},
