@@ -147,7 +147,7 @@
   {"slug": "monitor-arm-tension-adjust", "title": "モニターアームが下がる・戻るときの調整｜ガススプリングの強さの合わせ方", "category": "monitor", "status": "done"},
   {"slug": "keyboard-tilt-legs", "title": "キーボードの傾き（チルト脚）は使うべき？｜手首の角度の考え方", "category": "productivity", "status": "done"},
   {"slug": "online-presentation-setup", "title": "Web会議でのプレゼン環境の作り方｜画面共有と2画面の使い分け", "category": "productivity", "status": "done"},
-  {"slug": "headphone-earpad-replace", "title": "ヘッドホンのイヤーパッド交換と手入れ｜在宅ワークで長く使うコツ", "category": "audio", "status": "todo"},
+  {"slug": "headphone-earpad-replace", "title": "ヘッドホンのイヤーパッド交換と手入れ｜在宅ワークで長く使うコツ", "category": "audio", "status": "done"},
   {"slug": "glasses-reflection-meetings", "title": "Web会議でメガネに画面が映るときの対策｜照明と角度の工夫", "category": "lighting", "status": "todo"},
   {"slug": "laptop-security-lock", "title": "ノートPCのセキュリティワイヤーは必要？｜自宅・外出先の盗難対策", "category": "productivity", "status": "todo"},
   {"slug": "usb-c-cable-types", "title": "USB-Cケーブルの選び方｜充電・データ・映像の対応の見分け方", "category": "productivity", "status": "todo"},
