@@ -156,7 +156,7 @@
   {"slug": "drink-spill-protect-pc", "title": "デスクで飲み物をこぼさない工夫｜PCとキーボードを水濡れから守る", "category": "desk", "status": "done"},
   {"slug": "monitor-dead-pixel-check", "title": "モニターのドット抜け・ムラの確認方法｜購入後すぐにチェックする手順", "category": "monitor", "status": "done"},
   {"slug": "laptop-clamshell-mode", "title": "ノートPCを閉じて外部モニターで使う方法｜クラムシェルモードの設定と注意", "category": "monitor", "status": "done"},
-  {"slug": "mouse-dpi-pointer-speed", "title": "マウスのDPIとポインター速度の合わせ方｜手首を動かしすぎない設定", "category": "productivity", "status": "todo"},
+  {"slug": "mouse-dpi-pointer-speed", "title": "マウスのDPIとポインター速度の合わせ方｜手首を動かしすぎない設定", "category": "productivity", "status": "done"},
   {"slug": "gaming-chair-for-work", "title": "ゲーミングチェアは仕事に向く？｜オフィスチェアとの違いと選び方", "category": "desk", "status": "todo"},
   {"slug": "usb-audio-interface", "title": "Web会議にオーディオインターフェースは必要？｜USBマイクとの違い", "category": "audio", "status": "todo"},
   {"slug": "pc-speakers-desk", "title": "PCスピーカーの選び方｜デスクで聞きやすい置き方と音量", "category": "audio", "status": "todo"},
