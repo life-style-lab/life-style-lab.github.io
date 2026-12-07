@@ -158,7 +158,7 @@
   {"slug": "laptop-clamshell-mode", "title": "ノートPCを閉じて外部モニターで使う方法｜クラムシェルモードの設定と注意", "category": "monitor", "status": "done"},
   {"slug": "mouse-dpi-pointer-speed", "title": "マウスのDPIとポインター速度の合わせ方｜手首を動かしすぎない設定", "category": "productivity", "status": "done"},
   {"slug": "gaming-chair-for-work", "title": "ゲーミングチェアは仕事に向く？｜オフィスチェアとの違いと選び方", "category": "desk", "status": "done"},
-  {"slug": "usb-audio-interface", "title": "Web会議にオーディオインターフェースは必要？｜USBマイクとの違い", "category": "audio", "status": "todo"},
+  {"slug": "usb-audio-interface", "title": "Web会議にオーディオインターフェースは必要？｜USBマイクとの違い", "category": "audio", "status": "done"},
   {"slug": "pc-speakers-desk", "title": "PCスピーカーの選び方｜デスクで聞きやすい置き方と音量", "category": "audio", "status": "todo"},
   {"slug": "windowless-room-lighting", "title": "窓のない部屋で在宅ワークするときの照明｜明るさと色の目安", "category": "lighting", "status": "todo"},
   {"slug": "monitor-replacement-signs", "title": "モニターの買い替えどき｜寿命の目安と劣化のサイン", "category": "monitor", "status": "todo"},
