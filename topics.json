@@ -163,7 +163,7 @@
   {"slug": "windowless-room-lighting", "title": "窓のない部屋で在宅ワークするときの照明｜明るさと色の目安", "category": "lighting", "status": "done"},
   {"slug": "monitor-replacement-signs", "title": "モニターの買い替えどき｜寿命の目安と劣化のサイン", "category": "monitor", "status": "done"},
   {"slug": "desk-wobble-fix", "title": "デスクがぐらつく・揺れるときの対処｜脚の調整と補強", "category": "desk", "status": "done"},
-  {"slug": "chair-gas-cylinder-sinking", "title": "椅子が勝手に下がるときの対処｜ガスシリンダーの点検と交換", "category": "desk", "status": "todo"},
+  {"slug": "chair-gas-cylinder-sinking", "title": "椅子が勝手に下がるときの対処｜ガスシリンダーの点検と交換", "category": "desk", "status": "done"},
   {"slug": "neighbor-noise-soundproof", "title": "隣の部屋や外の音が気になるときの対策｜窓・ドアのすき間と遮音", "category": "audio", "status": "todo"},
   {"slug": "earplugs-for-focus", "title": "集中したいときの耳栓の選び方｜遮音性能と着け心地", "category": "audio", "status": "todo"},
   {"slug": "laptop-battery-swelling", "title": "ノートPCのバッテリー膨張に気づいたら｜サインと安全な対処", "category": "productivity", "status": "todo"},
