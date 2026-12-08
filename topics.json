@@ -159,9 +159,19 @@
   {"slug": "mouse-dpi-pointer-speed", "title": "マウスのDPIとポインター速度の合わせ方｜手首を動かしすぎない設定", "category": "productivity", "status": "done"},
   {"slug": "gaming-chair-for-work", "title": "ゲーミングチェアは仕事に向く？｜オフィスチェアとの違いと選び方", "category": "desk", "status": "done"},
   {"slug": "usb-audio-interface", "title": "Web会議にオーディオインターフェースは必要？｜USBマイクとの違い", "category": "audio", "status": "done"},
-  {"slug": "pc-speakers-desk", "title": "PCスピーカーの選び方｜デスクで聞きやすい置き方と音量", "category": "audio", "status": "todo"},
+  {"slug": "pc-speakers-desk", "title": "PCスピーカーの選び方｜デスクで聞きやすい置き方と音量", "category": "audio", "status": "done"},
   {"slug": "windowless-room-lighting", "title": "窓のない部屋で在宅ワークするときの照明｜明るさと色の目安", "category": "lighting", "status": "todo"},
   {"slug": "monitor-replacement-signs", "title": "モニターの買い替えどき｜寿命の目安と劣化のサイン", "category": "monitor", "status": "todo"},
   {"slug": "desk-wobble-fix", "title": "デスクがぐらつく・揺れるときの対処｜脚の調整と補強", "category": "desk", "status": "todo"},
-  {"slug": "chair-gas-cylinder-sinking", "title": "椅子が勝手に下がるときの対処｜ガスシリンダーの点検と交換", "category": "desk", "status": "todo"}
+  {"slug": "chair-gas-cylinder-sinking", "title": "椅子が勝手に下がるときの対処｜ガスシリンダーの点検と交換", "category": "desk", "status": "todo"},
+  {"slug": "neighbor-noise-soundproof", "title": "隣の部屋や外の音が気になるときの対策｜窓・ドアのすき間と遮音", "category": "audio", "status": "todo"},
+  {"slug": "earplugs-for-focus", "title": "集中したいときの耳栓の選び方｜遮音性能と着け心地", "category": "audio", "status": "todo"},
+  {"slug": "laptop-battery-swelling", "title": "ノートPCのバッテリー膨張に気づいたら｜サインと安全な対処", "category": "productivity", "status": "todo"},
+  {"slug": "floor-sitting-low-desk", "title": "床に座って在宅ワークするときのコツ｜座椅子とローテーブルの選び方", "category": "desk", "status": "todo"},
+  {"slug": "monitors-different-sizes", "title": "サイズや解像度が違うモニターを並べるコツ｜拡大率と高さの合わせ方", "category": "monitor", "status": "todo"},
+  {"slug": "glossy-vs-matte-monitor", "title": "光沢（グレア）と非光沢（ノングレア）モニターの違い｜在宅ワークでの選び方", "category": "monitor", "status": "todo"},
+  {"slug": "hand-stretch-typing", "title": "タイピングの合間にできる手と指のストレッチ｜こわばりを感じたら", "category": "health", "status": "todo"},
+  {"slug": "desk-edge-forearm", "title": "机の角が腕に当たって痛いときの対策｜エッジガードと座り方", "category": "desk", "status": "todo"},
+  {"slug": "text-snippets-dictionary", "title": "よく使う文章をすばやく入力する方法｜ユーザー辞書とスニペット", "category": "productivity", "status": "todo"},
+  {"slug": "cross-legs-sitting-habit", "title": "座るときに足を組む癖が気になるときの見直し方｜椅子と足元の環境", "category": "health", "status": "todo"}
 ]
