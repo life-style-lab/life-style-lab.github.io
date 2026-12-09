@@ -170,8 +170,18 @@
   {"slug": "floor-sitting-low-desk", "title": "床に座って在宅ワークするときのコツ｜座椅子とローテーブルの選び方", "category": "desk", "status": "done"},
   {"slug": "monitors-different-sizes", "title": "サイズや解像度が違うモニターを並べるコツ｜拡大率と高さの合わせ方", "category": "monitor", "status": "done"},
   {"slug": "glossy-vs-matte-monitor", "title": "光沢（グレア）と非光沢（ノングレア）モニターの違い｜在宅ワークでの選び方", "category": "monitor", "status": "done"},
-  {"slug": "hand-stretch-typing", "title": "タイピングの合間にできる手と指のストレッチ｜こわばりを感じたら", "category": "health", "status": "todo"},
+  {"slug": "hand-stretch-typing", "title": "タイピングの合間にできる手と指のストレッチ｜こわばりを感じたら", "category": "health", "status": "done"},
   {"slug": "desk-edge-forearm", "title": "机の角が腕に当たって痛いときの対策｜エッジガードと座り方", "category": "desk", "status": "todo"},
   {"slug": "text-snippets-dictionary", "title": "よく使う文章をすばやく入力する方法｜ユーザー辞書とスニペット", "category": "productivity", "status": "todo"},
-  {"slug": "cross-legs-sitting-habit", "title": "座るときに足を組む癖が気になるときの見直し方｜椅子と足元の環境", "category": "health", "status": "todo"}
+  {"slug": "cross-legs-sitting-habit", "title": "座るときに足を組む癖が気になるときの見直し方｜椅子と足元の環境", "category": "health", "status": "todo"},
+  {"slug": "public-wifi-security", "title": "外出先のフリーWi-Fiで仕事するときの注意｜安全に使う設定", "category": "productivity", "status": "todo"},
+  {"slug": "dark-mode-eyes", "title": "ダークモードは目にやさしい？｜明るい表示との使い分け", "category": "monitor", "status": "todo"},
+  {"slug": "heavy-person-office-chair", "title": "体格の大きい人のオフィスチェア選び｜耐荷重と座面の広さ", "category": "desk", "status": "todo"},
+  {"slug": "left-handed-desk-layout", "title": "左利きの人のデスク配置｜マウス・ライト・書類の置き方", "category": "desk", "status": "todo"},
+  {"slug": "notification-focus-settings", "title": "通知を減らして集中する設定｜PCとスマホの集中モード", "category": "productivity", "status": "todo"},
+  {"slug": "mic-pop-filter", "title": "マイクのポップガードは必要？｜息の音を抑える置き方", "category": "audio", "status": "todo"},
+  {"slug": "smart-bulb-schedule", "title": "スマート電球で仕事部屋の照明を自動化｜時間で明るさと色を変える", "category": "lighting", "status": "todo"},
+  {"slug": "walking-phone-meeting", "title": "歩きながら電話会議をするコツ｜座りっぱなしを減らす", "category": "health", "status": "todo"},
+  {"slug": "cafe-work-etiquette", "title": "カフェで仕事するときの準備とマナー｜電源・通信・音の配慮", "category": "productivity", "status": "todo"},
+  {"slug": "wall-color-room-brightness", "title": "壁の色で部屋の明るさは変わる？｜反射率と照明の考え方", "category": "lighting", "status": "todo"}
 ]
