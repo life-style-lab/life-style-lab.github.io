@@ -182,7 +182,7 @@
   {"slug": "mic-pop-filter", "title": "マイクのポップガードは必要？｜息の音を抑える置き方", "category": "audio", "status": "done"},
   {"slug": "smart-bulb-schedule", "title": "スマート電球で仕事部屋の照明を自動化｜時間で明るさと色を変える", "category": "lighting", "status": "done"},
   {"slug": "walking-phone-meeting", "title": "歩きながら電話会議をするコツ｜座りっぱなしを減らす", "category": "health", "status": "done"},
-  {"slug": "cafe-work-etiquette", "title": "カフェで仕事するときの準備とマナー｜電源・通信・音の配慮", "category": "productivity", "status": "todo"},
+  {"slug": "cafe-work-etiquette", "title": "カフェで仕事するときの準備とマナー｜電源・通信・音の配慮", "category": "productivity", "status": "done"},
   {"slug": "wall-color-room-brightness", "title": "壁の色で部屋の明るさは変わる？｜反射率と照明の考え方", "category": "lighting", "status": "todo"},
   {"slug": "trackball-mouse", "title": "トラックボールマウスの選び方｜親指型と人差し指型の違い", "category": "desk", "status": "todo"},
   {"slug": "monitor-wall-mount", "title": "モニターの壁掛けはできる？｜VESA規格と壁の強度の確認", "category": "monitor", "status": "todo"},
