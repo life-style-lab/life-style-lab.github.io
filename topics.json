@@ -180,8 +180,18 @@
   {"slug": "left-handed-desk-layout", "title": "左利きの人のデスク配置｜マウス・ライト・書類の置き方", "category": "desk", "status": "done"},
   {"slug": "notification-focus-settings", "title": "通知を減らして集中する設定｜PCとスマホの集中モード", "category": "productivity", "status": "done"},
   {"slug": "mic-pop-filter", "title": "マイクのポップガードは必要？｜息の音を抑える置き方", "category": "audio", "status": "done"},
-  {"slug": "smart-bulb-schedule", "title": "スマート電球で仕事部屋の照明を自動化｜時間で明るさと色を変える", "category": "lighting", "status": "todo"},
+  {"slug": "smart-bulb-schedule", "title": "スマート電球で仕事部屋の照明を自動化｜時間で明るさと色を変える", "category": "lighting", "status": "done"},
   {"slug": "walking-phone-meeting", "title": "歩きながら電話会議をするコツ｜座りっぱなしを減らす", "category": "health", "status": "todo"},
   {"slug": "cafe-work-etiquette", "title": "カフェで仕事するときの準備とマナー｜電源・通信・音の配慮", "category": "productivity", "status": "todo"},
-  {"slug": "wall-color-room-brightness", "title": "壁の色で部屋の明るさは変わる？｜反射率と照明の考え方", "category": "lighting", "status": "todo"}
+  {"slug": "wall-color-room-brightness", "title": "壁の色で部屋の明るさは変わる？｜反射率と照明の考え方", "category": "lighting", "status": "todo"},
+  {"slug": "trackball-mouse", "title": "トラックボールマウスの選び方｜親指型と人差し指型の違い", "category": "desk", "status": "todo"},
+  {"slug": "monitor-wall-mount", "title": "モニターの壁掛けはできる？｜VESA規格と壁の強度の確認", "category": "monitor", "status": "todo"},
+  {"slug": "laptop-multi-display-output", "title": "ノートPCで2画面出力できない原因｜MSTとDisplayLinkの違い", "category": "monitor", "status": "todo"},
+  {"slug": "headphone-volume-hearing", "title": "ヘッドホンの音量はどれくらい？｜在宅ワークで耳を守る目安", "category": "health", "status": "todo"},
+  {"slug": "oled-monitor-burn-in", "title": "有機ELモニターは仕事に向く？｜焼き付きを防ぐ設定", "category": "monitor", "status": "todo"},
+  {"slug": "multi-pairing-keyboard", "title": "マルチペアリングキーボードの選び方｜PCとタブレットを切り替え", "category": "desk", "status": "todo"},
+  {"slug": "screen-recording-explain", "title": "画面録画で説明動画を作るコツ｜会議を減らす在宅ワーク術", "category": "productivity", "status": "todo"},
+  {"slug": "busy-light-meeting-sign", "title": "会議中を家族に知らせる方法｜オンエアランプの選び方", "category": "productivity", "status": "todo"},
+  {"slug": "lumbar-support-adjust", "title": "椅子のランバーサポートの合わせ方｜高さと張り出しの目安", "category": "health", "status": "todo"},
+  {"slug": "webcam-resolution-choice", "title": "Webカメラは1080pと4Kどちらが必要？｜画質を決める要素", "category": "audio", "status": "todo"}
 ]
