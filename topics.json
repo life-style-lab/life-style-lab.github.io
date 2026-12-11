@@ -190,8 +190,18 @@
   {"slug": "headphone-volume-hearing", "title": "ヘッドホンの音量はどれくらい？｜在宅ワークで耳を守る目安", "category": "health", "status": "done"},
   {"slug": "oled-monitor-burn-in", "title": "有機ELモニターは仕事に向く？｜焼き付きを防ぐ設定", "category": "monitor", "status": "done"},
   {"slug": "multi-pairing-keyboard", "title": "マルチペアリングキーボードの選び方｜PCとタブレットを切り替え", "category": "desk", "status": "done"},
-  {"slug": "screen-recording-explain", "title": "画面録画で説明動画を作るコツ｜会議を減らす在宅ワーク術", "category": "productivity", "status": "todo"},
+  {"slug": "screen-recording-explain", "title": "画面録画で説明動画を作るコツ｜会議を減らす在宅ワーク術", "category": "productivity", "status": "done"},
   {"slug": "busy-light-meeting-sign", "title": "会議中を家族に知らせる方法｜オンエアランプの選び方", "category": "productivity", "status": "todo"},
   {"slug": "lumbar-support-adjust", "title": "椅子のランバーサポートの合わせ方｜高さと張り出しの目安", "category": "health", "status": "todo"},
-  {"slug": "webcam-resolution-choice", "title": "Webカメラは1080pと4Kどちらが必要？｜画質を決める要素", "category": "audio", "status": "todo"}
+  {"slug": "webcam-resolution-choice", "title": "Webカメラは1080pと4Kどちらが必要？｜画質を決める要素", "category": "audio", "status": "todo"},
+  {"slug": "second-hand-monitor", "title": "中古モニターを買うときのチェックポイント｜ドット抜け・使用時間", "category": "monitor", "status": "todo"},
+  {"slug": "ipad-for-work", "title": "iPadで在宅ワークはできる？｜キーボードと外部モニターの使い方", "category": "productivity", "status": "todo"},
+  {"slug": "usb-charger-multi-port", "title": "複数ポートのUSB充電器の選び方｜W数の配分と安全", "category": "desk", "status": "todo"},
+  {"slug": "meeting-captions-transcription", "title": "Web会議の字幕・文字起こし機能の使い方｜聞き逃しを減らす", "category": "productivity", "status": "todo"},
+  {"slug": "vpn-remote-work", "title": "在宅ワークのVPNとは？｜つながらない・遅いときの確認点", "category": "productivity", "status": "todo"},
+  {"slug": "armless-office-chair", "title": "ひじ掛けなしの椅子は仕事に向く？｜メリットと選び方", "category": "desk", "status": "todo"},
+  {"slug": "mic-mute-button", "title": "ミュートボタン付きマイクの選び方｜会議の誤発言を防ぐ", "category": "audio", "status": "todo"},
+  {"slug": "email-inbox-processing", "title": "メール処理を早くするコツ｜受信トレイを整理する在宅ワーク術", "category": "productivity", "status": "todo"},
+  {"slug": "online-whiteboard-tools", "title": "オンラインホワイトボードの使い方｜Web会議で図を描く", "category": "productivity", "status": "todo"},
+  {"slug": "file-naming-folders", "title": "ファイル名の付け方とフォルダ整理｜在宅ワークで探さないコツ", "category": "productivity", "status": "todo"}
 ]
