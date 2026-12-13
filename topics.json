@@ -200,8 +200,18 @@
   {"slug": "meeting-captions-transcription", "title": "Web会議の字幕・文字起こし機能の使い方｜聞き逃しを減らす", "category": "productivity", "status": "done"},
   {"slug": "vpn-remote-work", "title": "在宅ワークのVPNとは？｜つながらない・遅いときの確認点", "category": "productivity", "status": "done"},
   {"slug": "armless-office-chair", "title": "ひじ掛けなしの椅子は仕事に向く？｜メリットと選び方", "category": "desk", "status": "done"},
-  {"slug": "mic-mute-button", "title": "ミュートボタン付きマイクの選び方｜会議の誤発言を防ぐ", "category": "audio", "status": "todo"},
+  {"slug": "mic-mute-button", "title": "ミュートボタン付きマイクの選び方｜会議の誤発言を防ぐ", "category": "audio", "status": "done"},
   {"slug": "email-inbox-processing", "title": "メール処理を早くするコツ｜受信トレイを整理する在宅ワーク術", "category": "productivity", "status": "todo"},
   {"slug": "online-whiteboard-tools", "title": "オンラインホワイトボードの使い方｜Web会議で図を描く", "category": "productivity", "status": "todo"},
-  {"slug": "file-naming-folders", "title": "ファイル名の付け方とフォルダ整理｜在宅ワークで探さないコツ", "category": "productivity", "status": "todo"}
+  {"slug": "file-naming-folders", "title": "ファイル名の付け方とフォルダ整理｜在宅ワークで探さないコツ", "category": "productivity", "status": "todo"},
+  {"slug": "window-snap-layout", "title": "ウィンドウを並べて作業効率を上げる｜画面分割（スナップ）の使い方", "category": "productivity", "status": "todo"},
+  {"slug": "work-phone-separate", "title": "仕事用と私用のスマホは分けるべき？｜2台持ちとデュアルSIM", "category": "productivity", "status": "todo"},
+  {"slug": "pc-sleep-power-settings", "title": "PCのスリープと電源設定｜会議中に画面が消えるのを防ぐ", "category": "productivity", "status": "todo"},
+  {"slug": "stacked-monitors-vertical", "title": "モニターを上下2段に置く方法｜縦の2画面配置とアームの選び方", "category": "monitor", "status": "todo"},
+  {"slug": "scheduling-tool-booking", "title": "日程調整ツールの使い方｜在宅ワークの会議設定を早くする", "category": "productivity", "status": "todo"},
+  {"slug": "chat-writing-tips", "title": "チャットで伝わる書き方｜在宅ワークのテキストコミュニケーション", "category": "productivity", "status": "todo"},
+  {"slug": "wired-earphones-meetings", "title": "有線イヤホンはWeb会議に向く？｜遅延と充電の心配がない選び方", "category": "audio", "status": "todo"},
+  {"slug": "auto-brightness-monitor", "title": "画面の明るさ自動調整は使うべき？｜部屋の明るさと目の疲れ", "category": "monitor", "status": "todo"},
+  {"slug": "large-file-sharing", "title": "大きなファイルの送り方｜在宅ワークでの安全な共有方法", "category": "productivity", "status": "todo"},
+  {"slug": "ime-input-switch", "title": "日本語入力の切り替えを楽にする設定｜かな・英数キーの使い方", "category": "productivity", "status": "todo"}
 ]
