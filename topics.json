@@ -214,7 +214,7 @@
   {"slug": "auto-brightness-monitor", "title": "画面の明るさ自動調整は使うべき？｜部屋の明るさと目の疲れ", "category": "monitor", "status": "done"},
   {"slug": "large-file-sharing", "title": "大きなファイルの送り方｜在宅ワークでの安全な共有方法", "category": "productivity", "status": "done"},
   {"slug": "ime-input-switch", "title": "日本語入力の切り替えを楽にする設定｜かな・英数キーの使い方", "category": "productivity", "status": "done"},
-  {"slug": "two-step-verification", "title": "二段階認証の設定｜在宅ワークのアカウントを守る方法", "category": "productivity", "status": "todo"},
+  {"slug": "two-step-verification", "title": "二段階認証の設定｜在宅ワークのアカウントを守る方法", "category": "productivity", "status": "done"},
   {"slug": "guest-wifi-separation", "title": "ゲスト用Wi-Fiで機器を分ける｜仕事用PCを家庭のネットワークから守る", "category": "productivity", "status": "todo"},
   {"slug": "router-firmware-update", "title": "ルーターのファームウェア更新｜古いルーターの買い替えどき", "category": "productivity", "status": "todo"},
   {"slug": "monitor-audio-output", "title": "モニターから音を出す方法｜HDMI・DisplayPortの音声設定", "category": "audio", "status": "todo"},
