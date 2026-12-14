@@ -209,7 +209,7 @@
   {"slug": "pc-sleep-power-settings", "title": "PCのスリープと電源設定｜会議中に画面が消えるのを防ぐ", "category": "productivity", "status": "done"},
   {"slug": "stacked-monitors-vertical", "title": "モニターを上下2段に置く方法｜縦の2画面配置とアームの選び方", "category": "monitor", "status": "done"},
   {"slug": "scheduling-tool-booking", "title": "日程調整ツールの使い方｜在宅ワークの会議設定を早くする", "category": "productivity", "status": "done"},
-  {"slug": "chat-writing-tips", "title": "チャットで伝わる書き方｜在宅ワークのテキストコミュニケーション", "category": "productivity", "status": "todo"},
+  {"slug": "chat-writing-tips", "title": "チャットで伝わる書き方｜在宅ワークのテキストコミュニケーション", "category": "productivity", "status": "done"},
   {"slug": "wired-earphones-meetings", "title": "有線イヤホンはWeb会議に向く？｜遅延と充電の心配がない選び方", "category": "audio", "status": "todo"},
   {"slug": "auto-brightness-monitor", "title": "画面の明るさ自動調整は使うべき？｜部屋の明るさと目の疲れ", "category": "monitor", "status": "todo"},
   {"slug": "large-file-sharing", "title": "大きなファイルの送り方｜在宅ワークでの安全な共有方法", "category": "productivity", "status": "todo"},
