@@ -216,7 +216,7 @@
   {"slug": "ime-input-switch", "title": "日本語入力の切り替えを楽にする設定｜かな・英数キーの使い方", "category": "productivity", "status": "done"},
   {"slug": "two-step-verification", "title": "二段階認証の設定｜在宅ワークのアカウントを守る方法", "category": "productivity", "status": "done"},
   {"slug": "guest-wifi-separation", "title": "ゲスト用Wi-Fiで機器を分ける｜仕事用PCを家庭のネットワークから守る", "category": "productivity", "status": "done"},
-  {"slug": "router-firmware-update", "title": "ルーターのファームウェア更新｜古いルーターの買い替えどき", "category": "productivity", "status": "todo"},
+  {"slug": "router-firmware-update", "title": "ルーターのファームウェア更新｜古いルーターの買い替えどき", "category": "productivity", "status": "done"},
   {"slug": "monitor-audio-output", "title": "モニターから音を出す方法｜HDMI・DisplayPortの音声設定", "category": "audio", "status": "todo"},
   {"slug": "screenshot-tips", "title": "スクリーンショットの撮り方と共有のコツ｜Windows・Mac", "category": "productivity", "status": "todo"},
   {"slug": "pdf-annotation", "title": "PDFに書き込む方法｜資料の確認・修正指示を早くする", "category": "productivity", "status": "todo"},
