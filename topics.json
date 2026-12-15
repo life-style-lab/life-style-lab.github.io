@@ -222,7 +222,7 @@
   {"slug": "pdf-annotation", "title": "PDFに書き込む方法｜資料の確認・修正指示を早くする", "category": "productivity", "status": "done"},
   {"slug": "virtual-desktops", "title": "仮想デスクトップで作業を分ける｜仕事と私用の画面切り替え", "category": "productivity", "status": "done"},
   {"slug": "meeting-display-name", "title": "Web会議の表示名とプロフィール画像｜社外の会議で気をつけること", "category": "productivity", "status": "done"},
-  {"slug": "autosave-version-history", "title": "ファイルの自動保存とバージョン履歴｜作業が消えるのを防ぐ", "category": "productivity", "status": "todo"},
+  {"slug": "autosave-version-history", "title": "ファイルの自動保存とバージョン履歴｜作業が消えるのを防ぐ", "category": "productivity", "status": "done"},
   {"slug": "presentation-clicker", "title": "プレゼンター（リモコン）の選び方｜Web会議・対面での使い方", "category": "desk", "status": "todo"},
   {"slug": "mouse-side-buttons", "title": "マウスのサイドボタン活用術｜戻る・進むと好きな機能の割り当て", "category": "desk", "status": "todo"},
   {"slug": "browser-tab-management", "title": "ブラウザのタブを整理するコツ｜タブグループと仕事用プロファイル", "category": "productivity", "status": "todo"},
