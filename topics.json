@@ -219,7 +219,7 @@
   {"slug": "router-firmware-update", "title": "ルーターのファームウェア更新｜古いルーターの買い替えどき", "category": "productivity", "status": "done"},
   {"slug": "monitor-audio-output", "title": "モニターから音を出す方法｜HDMI・DisplayPortの音声設定", "category": "audio", "status": "done"},
   {"slug": "screenshot-tips", "title": "スクリーンショットの撮り方と共有のコツ｜Windows・Mac", "category": "productivity", "status": "done"},
-  {"slug": "pdf-annotation", "title": "PDFに書き込む方法｜資料の確認・修正指示を早くする", "category": "productivity", "status": "todo"},
+  {"slug": "pdf-annotation", "title": "PDFに書き込む方法｜資料の確認・修正指示を早くする", "category": "productivity", "status": "done"},
   {"slug": "virtual-desktops", "title": "仮想デスクトップで作業を分ける｜仕事と私用の画面切り替え", "category": "productivity", "status": "todo"},
   {"slug": "meeting-display-name", "title": "Web会議の表示名とプロフィール画像｜社外の会議で気をつけること", "category": "productivity", "status": "todo"},
   {"slug": "autosave-version-history", "title": "ファイルの自動保存とバージョン履歴｜作業が消えるのを防ぐ", "category": "productivity", "status": "todo"},
