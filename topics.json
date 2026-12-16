@@ -227,7 +227,7 @@
   {"slug": "mouse-side-buttons", "title": "マウスのサイドボタン活用術｜戻る・進むと好きな機能の割り当て", "category": "desk", "status": "done"},
   {"slug": "browser-tab-management", "title": "ブラウザのタブを整理するコツ｜タブグループと仕事用プロファイル", "category": "productivity", "status": "done"},
   {"slug": "pc-startup-apps", "title": "PCの起動が遅いときの見直し｜スタートアップアプリの整理", "category": "productivity", "status": "done"},
-  {"slug": "disk-space-cleanup", "title": "PCのストレージ容量が足りないときの対処｜不要ファイルの整理", "category": "productivity", "status": "todo"},
+  {"slug": "disk-space-cleanup", "title": "PCのストレージ容量が足りないときの対処｜不要ファイルの整理", "category": "productivity", "status": "done"},
   {"slug": "windows-update-active-hours", "title": "更新プログラムで作業が止まらない設定｜アクティブ時間と再起動", "category": "productivity", "status": "todo"},
   {"slug": "smishing-sms", "title": "宅配業者を装うSMSに注意｜スミッシングの見分け方", "category": "productivity", "status": "todo"},
   {"slug": "bluetooth-pairing-trouble", "title": "Bluetooth機器がつながらないときの対処｜ペアリングのやり直し", "category": "desk", "status": "todo"},
