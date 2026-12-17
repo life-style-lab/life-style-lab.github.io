@@ -241,7 +241,7 @@
   {"slug": "posture-reminder-apps", "title": "姿勢や休憩を思い出させる工夫｜リマインダーとタイマーの使い方", "category": "health", "status": "skipped"},
   {"slug": "calendar-color-coding", "title": "カレンダーの色分けで予定を整理｜在宅ワークの時間管理", "category": "productivity", "status": "done"},
   {"slug": "cloud-storage-choice", "title": "仕事用クラウドストレージの選び方｜OneDrive・Googleドライブ・Dropbox", "category": "productivity", "status": "done"},
-  {"slug": "keyboard-keycap-cleaning", "title": "キーボードのキーキャップ掃除｜外し方と洗い方の注意", "category": "desk", "status": "todo"},
+  {"slug": "keyboard-keycap-cleaning", "title": "キーボードのキーキャップ掃除｜外し方と洗い方の注意", "category": "desk", "status": "done"},
   {"slug": "monitor-speaker-bar", "title": "モニター下に置くサウンドバーの選び方｜USB給電で省スペース", "category": "audio", "status": "todo"},
   {"slug": "laptop-hinge-care", "title": "ノートPCのヒンジと画面を長持ちさせる扱い方｜開け閉めと持ち運び", "category": "desk", "status": "todo"},
   {"slug": "monitor-input-switching", "title": "モニターの入力切り替えを楽にする｜PCとノートPCを1台のモニターで", "category": "monitor", "status": "todo"},
