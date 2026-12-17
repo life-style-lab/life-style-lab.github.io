@@ -238,10 +238,20 @@
   {"slug": "headset-mic-not-picked-up", "title": "ヘッドセットのマイクが使えないときの確認｜4極・3極プラグと入力設定", "category": "audio", "status": "done"},
   {"slug": "desk-lamp-color-temperature", "title": "デスクライトの色温度の選び方｜昼白色と電球色の使い分け", "category": "lighting", "status": "skipped"},
   {"slug": "eye-drops-and-blinking", "title": "画面作業中のまばたきを意識する｜目の乾きを防ぐ習慣", "category": "health", "status": "skipped"},
-  {"slug": "posture-reminder-apps", "title": "姿勢や休憩を思い出させる工夫｜リマインダーとタイマーの使い方", "category": "health", "status": "todo"},
-  {"slug": "calendar-color-coding", "title": "カレンダーの色分けで予定を整理｜在宅ワークの時間管理", "category": "productivity", "status": "todo"},
+  {"slug": "posture-reminder-apps", "title": "姿勢や休憩を思い出させる工夫｜リマインダーとタイマーの使い方", "category": "health", "status": "skipped"},
+  {"slug": "calendar-color-coding", "title": "カレンダーの色分けで予定を整理｜在宅ワークの時間管理", "category": "productivity", "status": "done"},
   {"slug": "cloud-storage-choice", "title": "仕事用クラウドストレージの選び方｜OneDrive・Googleドライブ・Dropbox", "category": "productivity", "status": "done"},
   {"slug": "keyboard-keycap-cleaning", "title": "キーボードのキーキャップ掃除｜外し方と洗い方の注意", "category": "desk", "status": "todo"},
   {"slug": "monitor-speaker-bar", "title": "モニター下に置くサウンドバーの選び方｜USB給電で省スペース", "category": "audio", "status": "todo"},
-  {"slug": "laptop-hinge-care", "title": "ノートPCのヒンジと画面を長持ちさせる扱い方｜開け閉めと持ち運び", "category": "desk", "status": "todo"}
+  {"slug": "laptop-hinge-care", "title": "ノートPCのヒンジと画面を長持ちさせる扱い方｜開け閉めと持ち運び", "category": "desk", "status": "todo"},
+  {"slug": "monitor-input-switching", "title": "モニターの入力切り替えを楽にする｜PCとノートPCを1台のモニターで", "category": "monitor", "status": "todo"},
+  {"slug": "desk-cable-under-tray", "title": "デスク裏の配線トレーの選び方｜電源タップを浮かせて掃除しやすく", "category": "desk", "status": "todo"},
+  {"slug": "chair-seat-depth", "title": "椅子の座面の奥行きの合わせ方｜太ももの裏が当たるときの対処", "category": "desk", "status": "todo"},
+  {"slug": "led-desk-light-flicker", "title": "デスクライトのちらつきの見分け方｜スマホカメラでの確認と選び方", "category": "lighting", "status": "todo"},
+  {"slug": "meeting-room-reverb-headphones", "title": "オープン型とクローズド型ヘッドホン｜在宅ワークでの使い分け", "category": "audio", "status": "todo"},
+  {"slug": "standing-meeting-camera-height", "title": "立って会議に出るときのカメラ位置｜スタンディングデスクでのWeb会議", "category": "monitor", "status": "todo"},
+  {"slug": "winter-static-electricity-pc", "title": "冬の静電気からPCを守る｜パチッとしたときの注意と対策", "category": "desk", "status": "todo"},
+  {"slug": "weekly-review-routine", "title": "週の振り返りのやり方｜在宅ワークで仕事を溜めない習慣", "category": "productivity", "status": "todo"},
+  {"slug": "eye-level-laptop-meetings", "title": "ノートPCでWeb会議するときの目線｜画面の高さと角度の調整", "category": "monitor", "status": "todo"},
+  {"slug": "noise-white-noise-machine", "title": "ホワイトノイズで集中する｜生活音が気になるときの使い方", "category": "audio", "status": "todo"}
 ]
