@@ -235,7 +235,7 @@
   {"slug": "laptop-replacement-timing", "title": "ノートPCの買い替えどき｜サポート期限とバッテリーの目安", "category": "productivity", "status": "done"},
   {"slug": "mic-auto-gain-settings", "title": "マイク音量の自動調整をオフにする｜Web会議の声の大きさを安定させる", "category": "audio", "status": "done"},
   {"slug": "webcam-not-working", "title": "Webカメラが映らないときの確認｜アプリの許可とドライバー", "category": "monitor", "status": "done"},
-  {"slug": "headset-mic-not-picked-up", "title": "会議で声が届かないときの確認｜マイクの入力設定と選び方", "category": "audio", "status": "todo"},
+  {"slug": "headset-mic-not-picked-up", "title": "ヘッドセットのマイクが使えないときの確認｜4極・3極プラグと入力設定", "category": "audio", "status": "done"},
   {"slug": "desk-lamp-color-temperature", "title": "デスクライトの色温度の選び方｜昼白色と電球色の使い分け", "category": "lighting", "status": "todo"},
   {"slug": "eye-drops-and-blinking", "title": "画面作業中のまばたきを意識する｜目の乾きを防ぐ習慣", "category": "health", "status": "todo"},
   {"slug": "posture-reminder-apps", "title": "姿勢や休憩を思い出させる工夫｜リマインダーとタイマーの使い方", "category": "health", "status": "todo"},
