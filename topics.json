@@ -250,8 +250,18 @@
   {"slug": "led-desk-light-flicker", "title": "デスクライトのちらつきの見分け方｜スマホカメラでの確認と選び方", "category": "lighting", "status": "done"},
   {"slug": "meeting-room-reverb-headphones", "title": "オープン型とクローズド型ヘッドホン｜在宅ワークでの使い分け", "category": "audio", "status": "done"},
   {"slug": "standing-meeting-camera-height", "title": "立って会議に出るときのカメラ位置｜スタンディングデスクでのWeb会議", "category": "monitor", "status": "done"},
-  {"slug": "winter-static-electricity-pc", "title": "冬の静電気からPCを守る｜パチッとしたときの注意と対策", "category": "desk", "status": "todo"},
+  {"slug": "winter-static-electricity-pc", "title": "冬の静電気からPCを守る｜パチッとしたときの注意と対策", "category": "desk", "status": "done"},
   {"slug": "weekly-review-routine", "title": "週の振り返りのやり方｜在宅ワークで仕事を溜めない習慣", "category": "productivity", "status": "todo"},
   {"slug": "eye-level-laptop-meetings", "title": "ノートPCでWeb会議するときの目線｜画面の高さと角度の調整", "category": "monitor", "status": "todo"},
-  {"slug": "noise-white-noise-machine", "title": "ホワイトノイズで集中する｜生活音が気になるときの使い方", "category": "audio", "status": "todo"}
+  {"slug": "noise-white-noise-machine", "title": "ホワイトノイズで集中する｜生活音が気になるときの使い方", "category": "audio", "status": "todo"},
+  {"slug": "ocr-text-from-image", "title": "画像やPDFの文字をテキストにする｜OCRで書き写しを減らす方法", "category": "productivity", "status": "todo"},
+  {"slug": "out-of-office-auto-reply", "title": "休暇中の自動返信の設定｜Outlook・Gmailの不在通知の書き方", "category": "productivity", "status": "todo"},
+  {"slug": "label-printer-desk", "title": "ラベルライターでデスクと書類を整理｜選び方と使いどころ", "category": "desk", "status": "todo"},
+  {"slug": "standing-desk-cable-slack", "title": "昇降デスクの配線のコツ｜高さを変えてもケーブルが突っ張らない", "category": "desk", "status": "todo"},
+  {"slug": "meeting-agenda-template", "title": "会議のアジェンダの作り方｜Web会議を短く終わらせる準備", "category": "productivity", "status": "todo"},
+  {"slug": "pdf-merge-split", "title": "PDFの結合・分割・ページ入れ替え｜無料でできる方法", "category": "productivity", "status": "todo"},
+  {"slug": "web-meeting-data-usage", "title": "Web会議のデータ通信量の目安｜テザリングやモバイル回線での注意", "category": "productivity", "status": "todo"},
+  {"slug": "monitor-brightness-room-light", "title": "モニターの明るさを部屋に合わせる｜まぶしさと暗さの調整方法", "category": "monitor", "status": "todo"},
+  {"slug": "desk-glass-mat-whiteboard", "title": "デスクに敷くガラス・アクリルマット｜書けるデスクマットの選び方", "category": "desk", "status": "todo"},
+  {"slug": "bluetooth-speakerphone-battery", "title": "会議用スピーカーフォンのバッテリーと給電｜長時間会議で切れないために", "category": "audio", "status": "todo"}
 ]
