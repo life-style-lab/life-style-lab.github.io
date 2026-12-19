@@ -38,7 +38,7 @@ tags: [スピーカーフォン, バッテリー, 充電, Web会議, ワイヤ�
 <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
 <g font-size="11" fill="#2b2d2f">
 <text x="14" y="20" font-size="12" font-weight="bold">1週間の会議時間と、バッテリーの通話時間を比べる</text>
-<line x1="120" y1="34" x2="120" y2="170" stroke="#b9bfc4" stroke-width="2"/>
+<line x1="120" y1="34" x2="120" y2="150" stroke="#b9bfc4" stroke-width="2"/>
 <text x="14" y="58">1日の会議</text>
 <rect x="120" y="46" width="40" height="18" fill="#b9bfc4"/>
 <text x="166" y="60" font-size="10">例：4時間</text>
