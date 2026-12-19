@@ -257,7 +257,7 @@
   {"slug": "ocr-text-from-image", "title": "画像やPDFの文字をテキストにする｜OCRで書き写しを減らす方法", "category": "productivity", "status": "done"},
   {"slug": "out-of-office-auto-reply", "title": "休暇中の自動返信の設定｜Outlook・Gmailの不在通知の書き方", "category": "productivity", "status": "done"},
   {"slug": "label-printer-desk", "title": "ラベルライターでデスクと書類を整理｜選び方と使いどころ", "category": "desk", "status": "done"},
-  {"slug": "standing-desk-cable-slack", "title": "昇降デスクの配線のコツ｜高さを変えてもケーブルが突っ張らない", "category": "desk", "status": "todo"},
+  {"slug": "standing-desk-cable-slack", "title": "昇降デスクの配線のコツ｜高さを変えてもケーブルが突っ張らない", "category": "desk", "status": "done"},
   {"slug": "meeting-agenda-template", "title": "会議のアジェンダの作り方｜Web会議を短く終わらせる準備", "category": "productivity", "status": "todo"},
   {"slug": "pdf-merge-split", "title": "PDFの結合・分割・ページ入れ替え｜無料でできる方法", "category": "productivity", "status": "todo"},
   {"slug": "web-meeting-data-usage", "title": "Web会議のデータ通信量の目安｜テザリングやモバイル回線での注意", "category": "productivity", "status": "todo"},
