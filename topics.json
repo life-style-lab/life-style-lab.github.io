@@ -255,7 +255,7 @@
   {"slug": "eye-level-laptop-meetings", "title": "ノートPCでWeb会議するときの目線｜画面の高さと角度の調整", "category": "monitor", "status": "skipped"},
   {"slug": "noise-white-noise-machine", "title": "ホワイトノイズで集中する｜生活音が気になるときの使い方", "category": "audio", "status": "done"},
   {"slug": "ocr-text-from-image", "title": "画像やPDFの文字をテキストにする｜OCRで書き写しを減らす方法", "category": "productivity", "status": "done"},
-  {"slug": "out-of-office-auto-reply", "title": "休暇中の自動返信の設定｜Outlook・Gmailの不在通知の書き方", "category": "productivity", "status": "todo"},
+  {"slug": "out-of-office-auto-reply", "title": "休暇中の自動返信の設定｜Outlook・Gmailの不在通知の書き方", "category": "productivity", "status": "done"},
   {"slug": "label-printer-desk", "title": "ラベルライターでデスクと書類を整理｜選び方と使いどころ", "category": "desk", "status": "todo"},
   {"slug": "standing-desk-cable-slack", "title": "昇降デスクの配線のコツ｜高さを変えてもケーブルが突っ張らない", "category": "desk", "status": "todo"},
   {"slug": "meeting-agenda-template", "title": "会議のアジェンダの作り方｜Web会議を短く終わらせる準備", "category": "productivity", "status": "todo"},
