@@ -260,8 +260,18 @@
   {"slug": "standing-desk-cable-slack", "title": "昇降デスクの配線のコツ｜高さを変えてもケーブルが突っ張らない", "category": "desk", "status": "done"},
   {"slug": "meeting-agenda-template", "title": "会議のアジェンダの作り方｜Web会議を短く終わらせる準備", "category": "productivity", "status": "done"},
   {"slug": "pdf-merge-split", "title": "PDFの結合・分割・ページ入れ替え｜無料でできる方法", "category": "productivity", "status": "done"},
-  {"slug": "web-meeting-data-usage", "title": "Web会議のデータ通信量の目安｜テザリングやモバイル回線での注意", "category": "productivity", "status": "todo"},
+  {"slug": "web-meeting-data-usage", "title": "Web会議のデータ通信量の目安｜テザリングやモバイル回線での注意", "category": "productivity", "status": "done"},
   {"slug": "monitor-brightness-room-light", "title": "モニターの明るさを部屋に合わせる｜まぶしさと暗さの調整方法", "category": "monitor", "status": "todo"},
   {"slug": "desk-glass-mat-whiteboard", "title": "デスクに敷くガラス・アクリルマット｜書けるデスクマットの選び方", "category": "desk", "status": "todo"},
-  {"slug": "bluetooth-speakerphone-battery", "title": "会議用スピーカーフォンのバッテリーと給電｜長時間会議で切れないために", "category": "audio", "status": "todo"}
+  {"slug": "bluetooth-speakerphone-battery", "title": "会議用スピーカーフォンのバッテリーと給電｜長時間会議で切れないために", "category": "audio", "status": "todo"},
+  {"slug": "kanban-task-board", "title": "カンバン方式でタスクを見える化｜在宅ワークのやることリスト", "category": "productivity", "status": "todo"},
+  {"slug": "time-tracking-work-log", "title": "作業時間を記録するコツ｜何に時間を使ったかを見える化", "category": "productivity", "status": "todo"},
+  {"slug": "email-signature-setup", "title": "メール署名の作り方と設定｜Outlook・Gmailで在宅ワークの連絡先を整える", "category": "productivity", "status": "todo"},
+  {"slug": "laptop-bag-backpack", "title": "ノートPCを持ち運ぶバッグの選び方｜リュック・トート・インナーケース", "category": "desk", "status": "todo"},
+  {"slug": "desk-document-tray", "title": "書類トレーでデスクの紙を整理｜未処理・処理済みの分け方", "category": "desk", "status": "todo"},
+  {"slug": "monitor-bias-lighting", "title": "モニター背面ライトの効果と選び方｜暗い部屋での画面のまぶしさ対策", "category": "lighting", "status": "todo"},
+  {"slug": "screen-share-privacy", "title": "画面共有で見られたくないものを隠す｜通知・タブ・デスクトップの整理", "category": "productivity", "status": "todo"},
+  {"slug": "wireless-mouse-battery", "title": "ワイヤレスマウスの電池と充電｜乾電池式と充電式の選び方", "category": "desk", "status": "todo"},
+  {"slug": "keyboard-cover-dust", "title": "キーボードカバーは必要？｜ほこり・飲みこぼし対策と打ちやすさ", "category": "desk", "status": "todo"},
+  {"slug": "pc-power-button-settings", "title": "電源ボタンとふたを閉じたときの動作設定｜ノートPCの誤操作を防ぐ", "category": "productivity", "status": "todo"}
 ]
