@@ -265,7 +265,7 @@
   {"slug": "desk-glass-mat-whiteboard", "title": "デスクに敷くガラス・アクリルマット｜書けるデスクマットの選び方", "category": "desk", "status": "skipped"},
   {"slug": "bluetooth-speakerphone-battery", "title": "会議用スピーカーフォンのバッテリーと給電｜長時間会議で切れないために", "category": "audio", "status": "done"},
   {"slug": "kanban-task-board", "title": "カンバン方式でタスクを見える化｜在宅ワークのやることリスト", "category": "productivity", "status": "done"},
-  {"slug": "time-tracking-work-log", "title": "作業時間を記録するコツ｜何に時間を使ったかを見える化", "category": "productivity", "status": "todo"},
+  {"slug": "time-tracking-work-log", "title": "作業時間を記録するコツ｜何に時間を使ったかを見える化", "category": "productivity", "status": "done"},
   {"slug": "email-signature-setup", "title": "メール署名の作り方と設定｜Outlook・Gmailで在宅ワークの連絡先を整える", "category": "productivity", "status": "todo"},
   {"slug": "laptop-bag-backpack", "title": "ノートPCを持ち運ぶバッグの選び方｜リュック・トート・インナーケース", "category": "desk", "status": "todo"},
   {"slug": "desk-document-tray", "title": "書類トレーでデスクの紙を整理｜未処理・処理済みの分け方", "category": "desk", "status": "todo"},
