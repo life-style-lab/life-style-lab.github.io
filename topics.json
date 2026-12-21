@@ -282,7 +282,7 @@
   {"slug": "windows-recovery-drive", "title": "回復ドライブを作っておく｜PCが起動しないときの備え", "category": "productivity", "status": "done"},
   {"slug": "screen-magnifier-zoom", "title": "画面の文字を大きくする方法｜拡大鏡と表示倍率の使い分け", "category": "monitor", "status": "done"},
   {"slug": "router-restart-network-trouble", "title": "ネットが遅い・つながらないときの再起動の順番｜ONU・ルーター・PC", "category": "productivity", "status": "done"},
-  {"slug": "spare-pc-backup-plan", "title": "PCが故障したときの代わりの準備｜在宅ワークの業務継続", "category": "productivity", "status": "todo"},
+  {"slug": "spare-pc-backup-plan", "title": "PCが故障したときの代わりの準備｜在宅ワークの業務継続", "category": "productivity", "status": "done"},
   {"slug": "living-room-desk-corner", "title": "リビングの一角に作業スペースを作る｜家族と共有する部屋のレイアウト", "category": "desk", "status": "todo"},
   {"slug": "file-search-quick", "title": "PC内のファイルをすばやく探す｜Windows・Macの検索のコツ", "category": "productivity", "status": "todo"},
   {"slug": "meeting-time-zone", "title": "海外とのWeb会議の時間調整｜時差とカレンダーのタイムゾーン設定", "category": "productivity", "status": "todo"},
