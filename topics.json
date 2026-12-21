@@ -279,7 +279,7 @@
   {"slug": "mouse-for-small-hands", "title": "手が小さい人のマウスの選び方｜サイズの測り方と持ち方", "category": "desk", "status": "done"},
   {"slug": "browser-extensions-safety", "title": "ブラウザ拡張機能を安全に使う｜仕事用PCで入れる前の確認", "category": "productivity", "status": "done"},
   {"slug": "cloud-sync-conflict-files", "title": "クラウド同期の「競合」ファイルとは｜重複を防ぐ使い方", "category": "productivity", "status": "done"},
-  {"slug": "windows-recovery-drive", "title": "回復ドライブを作っておく｜PCが起動しないときの備え", "category": "productivity", "status": "todo"},
+  {"slug": "windows-recovery-drive", "title": "回復ドライブを作っておく｜PCが起動しないときの備え", "category": "productivity", "status": "done"},
   {"slug": "screen-magnifier-zoom", "title": "画面の文字を大きくする方法｜拡大鏡と表示倍率の使い分け", "category": "monitor", "status": "todo"},
   {"slug": "router-restart-network-trouble", "title": "ネットが遅い・つながらないときの再起動の順番｜ONU・ルーター・PC", "category": "productivity", "status": "todo"},
   {"slug": "spare-pc-backup-plan", "title": "PCが故障したときの代わりの準備｜在宅ワークの業務継続", "category": "productivity", "status": "todo"},
