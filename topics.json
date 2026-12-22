@@ -290,8 +290,18 @@
   {"slug": "usb-flash-drive-security", "title": "USBメモリで仕事のデータを運ぶときの注意｜紛失・暗号化対策", "category": "productivity", "status": "done"},
   {"slug": "desk-lamp-clamp-vs-stand", "title": "クランプ式とスタンド式のデスクライト｜机に合う選び方", "category": "lighting", "status": "skipped"},
   {"slug": "headphone-sidetone", "title": "サイドトーンとは｜ヘッドセットで自分の声を聞いて話しやすく", "category": "audio", "status": "done"},
-  {"slug": "keyboard-keys-not-working", "title": "キーボードの一部のキーが反応しないとき｜確認する順番", "category": "desk", "status": "todo"},
+  {"slug": "keyboard-keys-not-working", "title": "キーボードの一部のキーが反応しないとき｜確認する順番", "category": "desk", "status": "done"},
   {"slug": "typing-practice-touch", "title": "タッチタイピングを身につける｜ホームポジションと練習のコツ", "category": "productivity", "status": "todo"},
   {"slug": "laptop-not-charging", "title": "ノートPCが充電されないとき｜アダプター・ケーブル・設定の確認", "category": "productivity", "status": "todo"},
-  {"slug": "monitor-no-wake-sleep", "title": "モニターがスリープから復帰しない｜映らないときの確認", "category": "monitor", "status": "todo"}
+  {"slug": "monitor-no-wake-sleep", "title": "モニターがスリープから復帰しない｜映らないときの確認", "category": "monitor", "status": "todo"},
+  {"slug": "pc-clock-time-sync", "title": "PCの時計がずれるときの直し方｜時刻の自動同期とタイムゾーン", "category": "productivity", "status": "todo"},
+  {"slug": "meeting-reactions-hand-raise", "title": "Web会議のリアクション・挙手機能｜発言しやすくする使い方", "category": "productivity", "status": "todo"},
+  {"slug": "email-mis-send-prevention", "title": "メールの誤送信を防ぐ｜宛先・添付の確認と送信取り消し", "category": "productivity", "status": "todo"},
+  {"slug": "meeting-breakout-rooms", "title": "ブレイクアウトルームの使い方｜少人数に分かれるWeb会議", "category": "productivity", "status": "todo"},
+  {"slug": "qr-code-phishing", "title": "QRコードの詐欺に注意｜読み取る前に確認したいポイント", "category": "productivity", "status": "todo"},
+  {"slug": "family-shared-calendar", "title": "家族と予定を共有する｜在宅ワークの会議時間を伝える方法", "category": "productivity", "status": "todo"},
+  {"slug": "pdf-password-protect", "title": "PDFにパスワードをかける方法｜社外に送るときの注意", "category": "productivity", "status": "todo"},
+  {"slug": "mouse-double-click-issue", "title": "マウスのクリックが勝手にダブルクリックになる｜原因と確認", "category": "desk", "status": "todo"},
+  {"slug": "green-screen-background", "title": "グリーンバックでWeb会議の背景をきれいに｜選び方と置き方", "category": "lighting", "status": "todo"},
+  {"slug": "earphone-cleaning", "title": "イヤホン・ヘッドセットの掃除｜イヤーチップとマイクの手入れ", "category": "audio", "status": "todo"}
 ]
