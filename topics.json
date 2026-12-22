@@ -286,7 +286,7 @@
   {"slug": "living-room-desk-corner", "title": "リビングの一角に作業スペースを作る｜家族と共有する部屋のレイアウト", "category": "desk", "status": "skipped"},
   {"slug": "file-search-quick", "title": "PC内のファイルをすばやく探す｜Windows・Macの検索のコツ", "category": "productivity", "status": "done"},
   {"slug": "meeting-time-zone", "title": "海外とのWeb会議の時間調整｜時差とカレンダーのタイムゾーン設定", "category": "productivity", "status": "done"},
-  {"slug": "meeting-recording-etiquette", "title": "Web会議を録画するときのマナー｜同意・保存・共有の注意", "category": "productivity", "status": "todo"},
+  {"slug": "meeting-recording-etiquette", "title": "Web会議を録画するときのマナー｜同意・保存・共有の注意", "category": "productivity", "status": "done"},
   {"slug": "usb-flash-drive-security", "title": "USBメモリで仕事のデータを運ぶときの注意｜紛失・暗号化対策", "category": "productivity", "status": "todo"},
   {"slug": "desk-lamp-clamp-vs-stand", "title": "クランプ式とスタンド式のデスクライト｜机に合う選び方", "category": "lighting", "status": "todo"},
   {"slug": "headphone-sidetone", "title": "サイドトーンとは｜ヘッドセットで自分の声を聞いて話しやすく", "category": "audio", "status": "todo"},
