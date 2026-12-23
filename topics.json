@@ -299,7 +299,7 @@
   {"slug": "email-mis-send-prevention", "title": "メールの誤送信を防ぐ｜宛先・添付の確認と送信取り消し", "category": "productivity", "status": "done"},
   {"slug": "meeting-breakout-rooms", "title": "ブレイクアウトルームの使い方｜少人数に分かれるWeb会議", "category": "productivity", "status": "done"},
   {"slug": "qr-code-phishing", "title": "QRコードの詐欺に注意｜読み取る前に確認したいポイント", "category": "productivity", "status": "done"},
-  {"slug": "family-shared-calendar", "title": "家族と予定を共有する｜在宅ワークの会議時間を伝える方法", "category": "productivity", "status": "todo"},
+  {"slug": "family-shared-calendar", "title": "家族と予定を共有する｜在宅ワークの会議時間を伝える方法", "category": "productivity", "status": "done"},
   {"slug": "pdf-password-protect", "title": "PDFにパスワードをかける方法｜社外に送るときの注意", "category": "productivity", "status": "todo"},
   {"slug": "mouse-double-click-issue", "title": "マウスのクリックが勝手にダブルクリックになる｜原因と確認", "category": "desk", "status": "todo"},
   {"slug": "green-screen-background", "title": "グリーンバックでWeb会議の背景をきれいに｜選び方と置き方", "category": "lighting", "status": "todo"},
