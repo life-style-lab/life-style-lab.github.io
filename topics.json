@@ -295,7 +295,7 @@
   {"slug": "laptop-not-charging", "title": "ノートPCが充電されないとき｜アダプター・ケーブル・設定の確認", "category": "productivity", "status": "done"},
   {"slug": "monitor-no-wake-sleep", "title": "モニターがスリープから復帰しない｜映らないときの確認", "category": "monitor", "status": "done"},
   {"slug": "pc-clock-time-sync", "title": "PCの時計がずれるときの直し方｜時刻の自動同期とタイムゾーン", "category": "productivity", "status": "done"},
-  {"slug": "meeting-reactions-hand-raise", "title": "Web会議のリアクション・挙手機能｜発言しやすくする使い方", "category": "productivity", "status": "todo"},
+  {"slug": "meeting-reactions-hand-raise", "title": "Web会議のリアクション・挙手機能｜発言しやすくする使い方", "category": "productivity", "status": "done"},
   {"slug": "email-mis-send-prevention", "title": "メールの誤送信を防ぐ｜宛先・添付の確認と送信取り消し", "category": "productivity", "status": "todo"},
   {"slug": "meeting-breakout-rooms", "title": "ブレイクアウトルームの使い方｜少人数に分かれるWeb会議", "category": "productivity", "status": "todo"},
   {"slug": "qr-code-phishing", "title": "QRコードの詐欺に注意｜読み取る前に確認したいポイント", "category": "productivity", "status": "todo"},
