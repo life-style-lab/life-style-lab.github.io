@@ -301,7 +301,7 @@
   {"slug": "qr-code-phishing", "title": "QRコードの詐欺に注意｜読み取る前に確認したいポイント", "category": "productivity", "status": "done"},
   {"slug": "family-shared-calendar", "title": "家族と予定を共有する｜在宅ワークの会議時間を伝える方法", "category": "productivity", "status": "done"},
   {"slug": "pdf-password-protect", "title": "PDFにパスワードをかける方法｜社外に送るときの注意", "category": "productivity", "status": "done"},
-  {"slug": "mouse-double-click-issue", "title": "マウスのクリックが勝手にダブルクリックになる｜原因と確認", "category": "desk", "status": "todo"},
+  {"slug": "mouse-double-click-issue", "title": "マウスのクリックが勝手にダブルクリックになる｜原因と確認", "category": "desk", "status": "done"},
   {"slug": "green-screen-background", "title": "グリーンバックでWeb会議の背景をきれいに｜選び方と置き方", "category": "lighting", "status": "todo"},
   {"slug": "earphone-cleaning", "title": "イヤホン・ヘッドセットの掃除｜イヤーチップとマイクの手入れ", "category": "audio", "status": "todo"},
   {"slug": "meeting-buffer-time", "title": "会議と会議の間に休憩を入れる｜カレンダーの会議短縮設定", "category": "productivity", "status": "todo"},
