@@ -303,7 +303,7 @@
   {"slug": "pdf-password-protect", "title": "PDFにパスワードをかける方法｜社外に送るときの注意", "category": "productivity", "status": "done"},
   {"slug": "mouse-double-click-issue", "title": "マウスのクリックが勝手にダブルクリックになる｜原因と確認", "category": "desk", "status": "done"},
   {"slug": "green-screen-background", "title": "グリーンバックでWeb会議の背景をきれいに｜選び方と置き方", "category": "lighting", "status": "done"},
-  {"slug": "earphone-cleaning", "title": "イヤホン・ヘッドセットの掃除｜イヤーチップとマイクの手入れ", "category": "audio", "status": "todo"},
+  {"slug": "earphone-cleaning", "title": "イヤホン・ヘッドセットの掃除｜イヤーチップとマイクの手入れ", "category": "audio", "status": "done"},
   {"slug": "meeting-buffer-time", "title": "会議と会議の間に休憩を入れる｜カレンダーの会議短縮設定", "category": "productivity", "status": "todo"},
   {"slug": "app-update-habits", "title": "アプリの更新を習慣にする｜ブラウザ・会議アプリのアップデート", "category": "productivity", "status": "todo"},
   {"slug": "office-chair-assembly", "title": "オフィスチェアが届いたら｜組み立てと最初の調整", "category": "desk", "status": "todo"},
