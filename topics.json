@@ -317,7 +317,7 @@
   {"slug": "calendar-working-location", "title": "カレンダーに勤務時間と勤務場所を設定する｜在宅・出社を伝える", "category": "productivity", "status": "done"},
   {"slug": "meeting-minutes-writing", "title": "議事録の書き方｜Web会議のあとに共有するメモのコツ", "category": "productivity", "status": "done"},
   {"slug": "pc-audio-crackling", "title": "PCの音がプツプツ途切れるとき｜確認する順番", "category": "audio", "status": "done"},
-  {"slug": "text-to-speech-proofreading", "title": "音声読み上げで文章を見直す｜誤字脱字に気づく方法", "category": "productivity", "status": "todo"},
+  {"slug": "text-to-speech-proofreading", "title": "音声読み上げで文章を見直す｜誤字脱字に気づく方法", "category": "productivity", "status": "done"},
   {"slug": "headset-mic-position", "title": "ヘッドセットのマイクの位置｜口からの距離と向きの目安", "category": "audio", "status": "todo"},
   {"slug": "printer-wifi-connection", "title": "プリンターをWi-Fiでつなぐ｜つながらないときの確認", "category": "productivity", "status": "todo"},
   {"slug": "meeting-noise-suppression", "title": "会議アプリのノイズ抑制機能｜Teams・Zoom・Meetの設定", "category": "audio", "status": "todo"},
