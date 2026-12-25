@@ -312,7 +312,7 @@
   {"slug": "desktop-icons-cleanup", "title": "デスクトップのアイコンを整理する｜散らからない置き方", "category": "productivity", "status": "done"},
   {"slug": "webcam-auto-framing", "title": "Webカメラの自動フレーミング｜動いても顔を中央に映す機能", "category": "lighting", "status": "done"},
   {"slug": "aircon-filter-cleaning", "title": "エアコンのフィルター掃除｜在宅ワークの部屋の空気と電気代", "category": "health", "status": "done"},
-  {"slug": "meeting-late-leave-etiquette", "title": "Web会議に遅れる・途中で抜けるとき｜連絡と入退室のマナー", "category": "productivity", "status": "todo"},
+  {"slug": "meeting-late-leave-etiquette", "title": "Web会議に遅れる・途中で抜けるとき｜連絡と入退室のマナー", "category": "productivity", "status": "done"},
   {"slug": "phone-stand-desk-video", "title": "スマホでWeb会議に参加するとき｜スタンドと置き方のコツ", "category": "desk", "status": "todo"},
   {"slug": "calendar-working-location", "title": "カレンダーに勤務時間と勤務場所を設定する｜在宅・出社を伝える", "category": "productivity", "status": "todo"},
   {"slug": "meeting-minutes-writing", "title": "議事録の書き方｜Web会議のあとに共有するメモのコツ", "category": "productivity", "status": "todo"},
