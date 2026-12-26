@@ -327,7 +327,7 @@
   {"slug": "email-scheduled-send", "title": "メールの予約送信｜Outlook・Gmailで送る時間を指定する", "category": "productivity", "status": "done"},
   {"slug": "mouse-scroll-settings", "title": "マウスのスクロール速度と方向の設定｜Windows・Mac", "category": "productivity", "status": "done"},
   {"slug": "keyboard-remap-keys", "title": "キーの割り当てを変える｜使わないキーを便利にする方法", "category": "productivity", "status": "done"},
-  {"slug": "document-comments-suggestions", "title": "共同編集のコメントと提案モード｜Word・Googleドキュメント", "category": "productivity", "status": "todo"},
+  {"slug": "document-comments-suggestions", "title": "共同編集のコメントと提案モード｜Word・Googleドキュメント", "category": "productivity", "status": "done"},
   {"slug": "file-compression-zip", "title": "ZIPファイルの圧縮と展開｜開けない・文字化けするときの確認", "category": "productivity", "status": "todo"},
   {"slug": "task-manager-slow-pc", "title": "PCが重いときのタスクマネージャーの見方｜CPU・メモリの確認", "category": "productivity", "status": "todo"},
   {"slug": "browser-cache-clear", "title": "ブラウザのキャッシュを削除する｜表示がおかしいときの対処", "category": "productivity", "status": "todo"},
