@@ -322,7 +322,7 @@
   {"slug": "printer-wifi-connection", "title": "プリンターをWi-Fiでつなぐ｜つながらないときの確認", "category": "productivity", "status": "done"},
   {"slug": "meeting-noise-suppression", "title": "会議アプリのノイズ抑制機能｜Teams・Zoom・Meetの設定", "category": "audio", "status": "skipped"},
   {"slug": "usb-c-port-dust", "title": "USB-C端子のほこり・汚れ対策｜挿さりにくいときの確認", "category": "desk", "status": "done"},
-  {"slug": "pc-shutdown-weekend", "title": "週末はPCをシャットダウンする？｜再起動と電源の切り方", "category": "productivity", "status": "todo"},
+  {"slug": "pc-shutdown-weekend", "title": "週末はPCをシャットダウンする？｜再起動と電源の切り方", "category": "productivity", "status": "done"},
   {"slug": "keyboard-tray-mouse-space", "title": "マウスを置くスペースが足りない｜机の上の配置の工夫", "category": "desk", "status": "todo"},
   {"slug": "email-scheduled-send", "title": "メールの予約送信｜Outlook・Gmailで送る時間を指定する", "category": "productivity", "status": "todo"},
   {"slug": "mouse-scroll-settings", "title": "マウスのスクロール速度と方向の設定｜Windows・Mac", "category": "productivity", "status": "todo"},
