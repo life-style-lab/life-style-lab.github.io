@@ -320,8 +320,18 @@
   {"slug": "text-to-speech-proofreading", "title": "音声読み上げで文章を見直す｜誤字脱字に気づく方法", "category": "productivity", "status": "done"},
   {"slug": "headset-mic-position", "title": "ヘッドセットのマイクの位置｜口からの距離と向きの目安", "category": "audio", "status": "done"},
   {"slug": "printer-wifi-connection", "title": "プリンターをWi-Fiでつなぐ｜つながらないときの確認", "category": "productivity", "status": "done"},
-  {"slug": "meeting-noise-suppression", "title": "会議アプリのノイズ抑制機能｜Teams・Zoom・Meetの設定", "category": "audio", "status": "todo"},
-  {"slug": "usb-c-port-dust", "title": "USB-C端子のほこり・汚れ対策｜挿さりにくいときの確認", "category": "desk", "status": "todo"},
+  {"slug": "meeting-noise-suppression", "title": "会議アプリのノイズ抑制機能｜Teams・Zoom・Meetの設定", "category": "audio", "status": "skipped"},
+  {"slug": "usb-c-port-dust", "title": "USB-C端子のほこり・汚れ対策｜挿さりにくいときの確認", "category": "desk", "status": "done"},
   {"slug": "pc-shutdown-weekend", "title": "週末はPCをシャットダウンする？｜再起動と電源の切り方", "category": "productivity", "status": "todo"},
-  {"slug": "keyboard-tray-mouse-space", "title": "マウスを置くスペースが足りない｜机の上の配置の工夫", "category": "desk", "status": "todo"}
+  {"slug": "keyboard-tray-mouse-space", "title": "マウスを置くスペースが足りない｜机の上の配置の工夫", "category": "desk", "status": "todo"},
+  {"slug": "email-scheduled-send", "title": "メールの予約送信｜Outlook・Gmailで送る時間を指定する", "category": "productivity", "status": "todo"},
+  {"slug": "mouse-scroll-settings", "title": "マウスのスクロール速度と方向の設定｜Windows・Mac", "category": "productivity", "status": "todo"},
+  {"slug": "keyboard-remap-keys", "title": "キーの割り当てを変える｜使わないキーを便利にする方法", "category": "productivity", "status": "todo"},
+  {"slug": "document-comments-suggestions", "title": "共同編集のコメントと提案モード｜Word・Googleドキュメント", "category": "productivity", "status": "todo"},
+  {"slug": "file-compression-zip", "title": "ZIPファイルの圧縮と展開｜開けない・文字化けするときの確認", "category": "productivity", "status": "todo"},
+  {"slug": "task-manager-slow-pc", "title": "PCが重いときのタスクマネージャーの見方｜CPU・メモリの確認", "category": "productivity", "status": "todo"},
+  {"slug": "browser-cache-clear", "title": "ブラウザのキャッシュを削除する｜表示がおかしいときの対処", "category": "productivity", "status": "todo"},
+  {"slug": "sticky-notes-desktop", "title": "デスクトップの付箋アプリ｜Windows・Macでメモを貼る", "category": "productivity", "status": "todo"},
+  {"slug": "excel-shortcuts-basics", "title": "Excelでよく使うショートカット｜在宅ワークの表作業を速くする", "category": "productivity", "status": "todo"},
+  {"slug": "office-file-compatibility", "title": "Word・Excelのファイルが開けない｜互換モードと形式の確認", "category": "productivity", "status": "todo"}
 ]
