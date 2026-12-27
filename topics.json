@@ -331,7 +331,7 @@
   {"slug": "file-compression-zip", "title": "ZIPファイルの圧縮と展開｜開けない・文字化けするときの確認", "category": "productivity", "status": "done"},
   {"slug": "task-manager-slow-pc", "title": "PCが重いときのタスクマネージャーの見方｜CPU・メモリの確認", "category": "productivity", "status": "done"},
   {"slug": "browser-cache-clear", "title": "ブラウザのキャッシュを削除する｜表示がおかしいときの対処", "category": "productivity", "status": "done"},
-  {"slug": "sticky-notes-desktop", "title": "デスクトップの付箋アプリ｜Windows・Macでメモを貼る", "category": "productivity", "status": "todo"},
+  {"slug": "sticky-notes-desktop", "title": "デスクトップの付箋アプリ｜Windows・Macでメモを貼る", "category": "productivity", "status": "done"},
   {"slug": "excel-shortcuts-basics", "title": "Excelでよく使うショートカット｜在宅ワークの表作業を速くする", "category": "productivity", "status": "todo"},
   {"slug": "office-file-compatibility", "title": "Word・Excelのファイルが開けない｜互換モードと形式の確認", "category": "productivity", "status": "todo"},
   {"slug": "screen-share-audio", "title": "画面共有で音も共有する｜Web会議で動画を流すときの設定", "category": "audio", "status": "todo"},
