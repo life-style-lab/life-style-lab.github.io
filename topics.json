@@ -333,7 +333,7 @@
   {"slug": "browser-cache-clear", "title": "ブラウザのキャッシュを削除する｜表示がおかしいときの対処", "category": "productivity", "status": "done"},
   {"slug": "sticky-notes-desktop", "title": "デスクトップの付箋アプリ｜Windows・Macでメモを貼る", "category": "productivity", "status": "done"},
   {"slug": "excel-shortcuts-basics", "title": "Excelでよく使うショートカット｜在宅ワークの表作業を速くする", "category": "productivity", "status": "done"},
-  {"slug": "office-file-compatibility", "title": "Word・Excelのファイルが開けない｜互換モードと形式の確認", "category": "productivity", "status": "todo"},
+  {"slug": "office-file-compatibility", "title": "Word・Excelのファイルが開けない｜互換モードと形式の確認", "category": "productivity", "status": "done"},
   {"slug": "screen-share-audio", "title": "画面共有で音も共有する｜Web会議で動画を流すときの設定", "category": "audio", "status": "todo"},
   {"slug": "meeting-invite-response", "title": "会議の招待への返信｜承諾・仮承諾・辞退の使い分け", "category": "productivity", "status": "todo"},
   {"slug": "chat-status-message", "title": "チャットのステータスメッセージ｜Teams・Slackで状況を伝える", "category": "productivity", "status": "todo"},
