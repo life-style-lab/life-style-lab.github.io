@@ -340,8 +340,18 @@
   {"slug": "phishing-email-signs", "title": "フィッシングメールの見分け方｜在宅ワークで確認するポイント", "category": "productivity", "status": "done"},
   {"slug": "mouse-pointer-visibility", "title": "マウスポインターを見やすくする｜大きさ・色・位置の表示", "category": "productivity", "status": "done"},
   {"slug": "meeting-poll", "title": "Web会議の投票機能｜Zoom・Teamsでアンケートを取る", "category": "productivity", "status": "done"},
-  {"slug": "email-search-tips", "title": "メールを素早く探す｜Outlook・Gmailの検索のコツ", "category": "productivity", "status": "todo"},
+  {"slug": "email-search-tips", "title": "メールを素早く探す｜Outlook・Gmailの検索のコツ", "category": "productivity", "status": "done"},
   {"slug": "bookmark-organize", "title": "ブラウザのブックマーク整理｜フォルダとバーの使い方", "category": "productivity", "status": "todo"},
   {"slug": "webcam-exposure-settings", "title": "Webカメラの明るさ・露出の設定｜顔が暗いときの調整", "category": "lighting", "status": "todo"},
-  {"slug": "keyboard-backlight-settings", "title": "キーボードのバックライト｜暗い部屋で打ちやすくする設定", "category": "lighting", "status": "todo"}
+  {"slug": "keyboard-backlight-settings", "title": "キーボードのバックライト｜暗い部屋で打ちやすくする設定", "category": "lighting", "status": "todo"},
+  {"slug": "meeting-reminder-settings", "title": "会議の通知（リマインダー）の設定｜Outlook・Googleカレンダー", "category": "productivity", "status": "todo"},
+  {"slug": "website-blocker-focus", "title": "気が散るサイトを見ないようにする｜ブロック機能の使い方", "category": "productivity", "status": "todo"},
+  {"slug": "laptop-energy-saver", "title": "ノートPCの省電力モード｜バッテリーを長持ちさせる設定", "category": "productivity", "status": "todo"},
+  {"slug": "translation-tools-work", "title": "翻訳ツールで英文メールを読む・書く｜仕事で使うときの注意", "category": "productivity", "status": "todo"},
+  {"slug": "newsletter-unsubscribe", "title": "不要なメルマガを整理する｜配信停止の安全なやり方", "category": "productivity", "status": "todo"},
+  {"slug": "deleted-file-recovery", "title": "削除したファイルを元に戻す｜ごみ箱とクラウドの復元", "category": "productivity", "status": "todo"},
+  {"slug": "emoji-symbol-input", "title": "絵文字・記号をすばやく入力する｜Windows・Macのパネル", "category": "productivity", "status": "todo"},
+  {"slug": "wifi-network-priority", "title": "Wi-Fiの接続先が勝手に変わる｜優先順位と自動接続の設定", "category": "productivity", "status": "todo"},
+  {"slug": "paste-plain-text", "title": "書式なしで貼り付ける｜文字だけをコピーするショートカット", "category": "productivity", "status": "todo"},
+  {"slug": "spell-check-settings", "title": "スペルチェック・文章校正の設定｜Word・ブラウザの使い方", "category": "productivity", "status": "todo"}
 ]
