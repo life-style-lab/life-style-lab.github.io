@@ -341,7 +341,7 @@
   {"slug": "mouse-pointer-visibility", "title": "マウスポインターを見やすくする｜大きさ・色・位置の表示", "category": "productivity", "status": "done"},
   {"slug": "meeting-poll", "title": "Web会議の投票機能｜Zoom・Teamsでアンケートを取る", "category": "productivity", "status": "done"},
   {"slug": "email-search-tips", "title": "メールを素早く探す｜Outlook・Gmailの検索のコツ", "category": "productivity", "status": "done"},
-  {"slug": "bookmark-organize", "title": "ブラウザのブックマーク整理｜フォルダとバーの使い方", "category": "productivity", "status": "todo"},
+  {"slug": "bookmark-organize", "title": "ブラウザのブックマーク整理｜フォルダとバーの使い方", "category": "productivity", "status": "done"},
   {"slug": "webcam-exposure-settings", "title": "Webカメラの明るさ・露出の設定｜顔が暗いときの調整", "category": "lighting", "status": "todo"},
   {"slug": "keyboard-backlight-settings", "title": "キーボードのバックライト｜暗い部屋で打ちやすくする設定", "category": "lighting", "status": "todo"},
   {"slug": "meeting-reminder-settings", "title": "会議の通知（リマインダー）の設定｜Outlook・Googleカレンダー", "category": "productivity", "status": "todo"},
