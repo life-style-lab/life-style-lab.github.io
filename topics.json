@@ -351,7 +351,7 @@
   {"slug": "newsletter-unsubscribe", "title": "不要なメルマガを整理する｜配信停止の安全なやり方", "category": "productivity", "status": "done"},
   {"slug": "deleted-file-recovery", "title": "削除したファイルを元に戻す｜ごみ箱とクラウドの復元", "category": "productivity", "status": "done"},
   {"slug": "emoji-symbol-input", "title": "絵文字・記号をすばやく入力する｜Windows・Macのパネル", "category": "productivity", "status": "done"},
-  {"slug": "wifi-network-priority", "title": "Wi-Fiの接続先が勝手に変わる｜優先順位と自動接続の設定", "category": "productivity", "status": "todo"},
+  {"slug": "wifi-network-priority", "title": "Wi-Fiの接続先が勝手に変わる｜優先順位と自動接続の設定", "category": "productivity", "status": "done"},
   {"slug": "paste-plain-text", "title": "書式なしで貼り付ける｜文字だけをコピーするショートカット", "category": "productivity", "status": "todo"},
   {"slug": "spell-check-settings", "title": "スペルチェック・文章校正の設定｜Word・ブラウザの使い方", "category": "productivity", "status": "todo"},
   {"slug": "pdf-electronic-signature", "title": "PDFに署名する｜手書きサインと電子署名の違い", "category": "productivity", "status": "todo"},
