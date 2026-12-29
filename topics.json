@@ -346,7 +346,7 @@
   {"slug": "keyboard-backlight-settings", "title": "キーボードのバックライト｜暗い部屋で打ちやすくする設定", "category": "lighting", "status": "done"},
   {"slug": "meeting-reminder-settings", "title": "会議の通知（リマインダー）の設定｜Outlook・Googleカレンダー", "category": "productivity", "status": "done"},
   {"slug": "website-blocker-focus", "title": "気が散るサイトを見ないようにする｜ブロック機能の使い方", "category": "productivity", "status": "done"},
-  {"slug": "laptop-energy-saver", "title": "ノートPCの省電力モード｜バッテリーを長持ちさせる設定", "category": "productivity", "status": "todo"},
+  {"slug": "laptop-energy-saver", "title": "ノートPCの省電力モード｜バッテリーを長持ちさせる設定", "category": "productivity", "status": "done"},
   {"slug": "translation-tools-work", "title": "翻訳ツールで英文メールを読む・書く｜仕事で使うときの注意", "category": "productivity", "status": "todo"},
   {"slug": "newsletter-unsubscribe", "title": "不要なメルマガを整理する｜配信停止の安全なやり方", "category": "productivity", "status": "todo"},
   {"slug": "deleted-file-recovery", "title": "削除したファイルを元に戻す｜ごみ箱とクラウドの復元", "category": "productivity", "status": "todo"},
