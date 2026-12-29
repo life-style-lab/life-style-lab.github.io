@@ -349,7 +349,7 @@
   {"slug": "laptop-energy-saver", "title": "ノートPCの省電力モード｜バッテリーを長持ちさせる設定", "category": "productivity", "status": "done"},
   {"slug": "translation-tools-work", "title": "翻訳ツールで英文メールを読む・書く｜仕事で使うときの注意", "category": "productivity", "status": "done"},
   {"slug": "newsletter-unsubscribe", "title": "不要なメルマガを整理する｜配信停止の安全なやり方", "category": "productivity", "status": "done"},
-  {"slug": "deleted-file-recovery", "title": "削除したファイルを元に戻す｜ごみ箱とクラウドの復元", "category": "productivity", "status": "todo"},
+  {"slug": "deleted-file-recovery", "title": "削除したファイルを元に戻す｜ごみ箱とクラウドの復元", "category": "productivity", "status": "done"},
   {"slug": "emoji-symbol-input", "title": "絵文字・記号をすばやく入力する｜Windows・Macのパネル", "category": "productivity", "status": "todo"},
   {"slug": "wifi-network-priority", "title": "Wi-Fiの接続先が勝手に変わる｜優先順位と自動接続の設定", "category": "productivity", "status": "todo"},
   {"slug": "paste-plain-text", "title": "書式なしで貼り付ける｜文字だけをコピーするショートカット", "category": "productivity", "status": "todo"},
