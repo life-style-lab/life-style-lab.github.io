@@ -358,7 +358,7 @@
   {"slug": "image-resize-send", "title": "画像のサイズを小さくする｜メール・チャットで送る前に", "category": "productivity", "status": "done"},
   {"slug": "phone-pc-file-transfer", "title": "スマホとPCでファイルを受け渡す｜写真や資料を送る方法", "category": "productivity", "status": "done"},
   {"slug": "internet-speed-test", "title": "回線速度の測り方｜Web会議に必要な速さの目安", "category": "productivity", "status": "done"},
-  {"slug": "meeting-view-layout", "title": "Web会議の画面表示を切り替える｜ギャラリーとスピーカー表示", "category": "productivity", "status": "todo"},
+  {"slug": "meeting-view-layout", "title": "Web会議の画面表示を切り替える｜ギャラリーとスピーカー表示", "category": "productivity", "status": "done"},
   {"slug": "chat-message-formatting", "title": "チャットの書式を使う｜太字・箇条書き・引用で読みやすく", "category": "productivity", "status": "todo"},
   {"slug": "phone-as-webcam", "title": "スマホをWebカメラとして使う｜連係カメラと注意点", "category": "lighting", "status": "todo"},
   {"slug": "printer-scan-to-pc", "title": "プリンターでスキャンしてPCに取り込む｜設定と保存先", "category": "productivity", "status": "todo"},
