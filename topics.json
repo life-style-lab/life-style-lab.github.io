@@ -353,7 +353,7 @@
   {"slug": "emoji-symbol-input", "title": "絵文字・記号をすばやく入力する｜Windows・Macのパネル", "category": "productivity", "status": "done"},
   {"slug": "wifi-network-priority", "title": "Wi-Fiの接続先が勝手に変わる｜優先順位と自動接続の設定", "category": "productivity", "status": "done"},
   {"slug": "paste-plain-text", "title": "書式なしで貼り付ける｜文字だけをコピーするショートカット", "category": "productivity", "status": "done"},
-  {"slug": "spell-check-settings", "title": "スペルチェック・文章校正の設定｜Word・ブラウザの使い方", "category": "productivity", "status": "todo"},
+  {"slug": "spell-check-settings", "title": "スペルチェック・文章校正の設定｜Word・ブラウザの使い方", "category": "productivity", "status": "done"},
   {"slug": "pdf-electronic-signature", "title": "PDFに署名する｜手書きサインと電子署名の違い", "category": "productivity", "status": "todo"},
   {"slug": "image-resize-send", "title": "画像のサイズを小さくする｜メール・チャットで送る前に", "category": "productivity", "status": "todo"},
   {"slug": "phone-pc-file-transfer", "title": "スマホとPCでファイルを受け渡す｜写真や資料を送る方法", "category": "productivity", "status": "todo"},
