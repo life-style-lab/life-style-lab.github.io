@@ -360,8 +360,18 @@
   {"slug": "internet-speed-test", "title": "回線速度の測り方｜Web会議に必要な速さの目安", "category": "productivity", "status": "done"},
   {"slug": "meeting-view-layout", "title": "Web会議の画面表示を切り替える｜ギャラリーとスピーカー表示", "category": "productivity", "status": "done"},
   {"slug": "chat-message-formatting", "title": "チャットの書式を使う｜太字・箇条書き・引用で読みやすく", "category": "productivity", "status": "done"},
-  {"slug": "phone-as-webcam", "title": "スマホをWebカメラとして使う｜連係カメラと注意点", "category": "lighting", "status": "todo"},
+  {"slug": "phone-as-webcam", "title": "スマホをWebカメラとして使う｜連係カメラと注意点", "category": "lighting", "status": "done"},
   {"slug": "printer-scan-to-pc", "title": "プリンターでスキャンしてPCに取り込む｜設定と保存先", "category": "productivity", "status": "todo"},
   {"slug": "monitor-earthquake-safety", "title": "モニター・PCの地震対策｜転倒と落下を防ぐ置き方", "category": "desk", "status": "todo"},
-  {"slug": "calendar-delegate-sharing", "title": "同僚と予定表を共有する｜Outlook・Googleカレンダーの権限", "category": "productivity", "status": "todo"}
+  {"slug": "calendar-delegate-sharing", "title": "同僚と予定表を共有する｜Outlook・Googleカレンダーの権限", "category": "productivity", "status": "todo"},
+  {"slug": "pdf-to-word-convert", "title": "PDFをWordで編集する｜変換とレイアウト崩れの対策", "category": "productivity", "status": "todo"},
+  {"slug": "screen-auto-lock", "title": "離席時の画面ロック｜自動ロックと動的ロックの設定", "category": "productivity", "status": "todo"},
+  {"slug": "excel-co-authoring", "title": "Excelを複数人で同時に編集する｜共同編集の注意点", "category": "productivity", "status": "todo"},
+  {"slug": "bluetooth-multipoint-headphones", "title": "マルチポイント接続｜PCとスマホにイヤホンを同時接続", "category": "audio", "status": "todo"},
+  {"slug": "file-extension-show", "title": "ファイルの拡張子を表示する｜種類の見分け方と注意点", "category": "productivity", "status": "todo"},
+  {"slug": "phone-notifications-on-pc", "title": "スマホの通知をPCで確認する｜スマホ連携の設定", "category": "productivity", "status": "todo"},
+  {"slug": "hybrid-meeting-room-audio", "title": "ハイブリッド会議で聞き取りやすくする｜会議室と在宅の混在", "category": "audio", "status": "todo"},
+  {"slug": "self-introduction-online", "title": "Web会議での自己紹介｜オンラインで伝わる話し方", "category": "productivity", "status": "todo"},
+  {"slug": "chair-rocking-tilt-lock", "title": "椅子のロッキングの使い方｜硬さ調整と固定のコツ", "category": "desk", "status": "todo"},
+  {"slug": "meeting-facilitation", "title": "Web会議の進行役のコツ｜時間内に終わらせる回し方", "category": "productivity", "status": "todo"}
 ]
