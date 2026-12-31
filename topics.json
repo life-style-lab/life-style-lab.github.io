@@ -361,7 +361,7 @@
   {"slug": "meeting-view-layout", "title": "Web会議の画面表示を切り替える｜ギャラリーとスピーカー表示", "category": "productivity", "status": "done"},
   {"slug": "chat-message-formatting", "title": "チャットの書式を使う｜太字・箇条書き・引用で読みやすく", "category": "productivity", "status": "done"},
   {"slug": "phone-as-webcam", "title": "スマホをWebカメラとして使う｜連係カメラと注意点", "category": "lighting", "status": "done"},
-  {"slug": "printer-scan-to-pc", "title": "プリンターでスキャンしてPCに取り込む｜設定と保存先", "category": "productivity", "status": "todo"},
+  {"slug": "printer-scan-to-pc", "title": "プリンターでスキャンしてPCに取り込む｜設定と保存先", "category": "productivity", "status": "done"},
   {"slug": "monitor-earthquake-safety", "title": "モニター・PCの地震対策｜転倒と落下を防ぐ置き方", "category": "desk", "status": "todo"},
   {"slug": "calendar-delegate-sharing", "title": "同僚と予定表を共有する｜Outlook・Googleカレンダーの権限", "category": "productivity", "status": "todo"},
   {"slug": "pdf-to-word-convert", "title": "PDFをWordで編集する｜変換とレイアウト崩れの対策", "category": "productivity", "status": "todo"},
