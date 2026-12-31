@@ -368,7 +368,7 @@
   {"slug": "screen-auto-lock", "title": "離席時の画面ロック｜自動ロックと動的ロックの設定", "category": "productivity", "status": "done"},
   {"slug": "excel-co-authoring", "title": "Excelを複数人で同時に編集する｜共同編集の注意点", "category": "productivity", "status": "done"},
   {"slug": "bluetooth-multipoint-headphones", "title": "マルチポイント接続｜PCとスマホにイヤホンを同時接続", "category": "audio", "status": "done"},
-  {"slug": "file-extension-show", "title": "ファイルの拡張子を表示する｜種類の見分け方と注意点", "category": "productivity", "status": "todo"},
+  {"slug": "file-extension-show", "title": "ファイルの拡張子を表示する｜種類の見分け方と注意点", "category": "productivity", "status": "done"},
   {"slug": "phone-notifications-on-pc", "title": "スマホの通知をPCで確認する｜スマホ連携の設定", "category": "productivity", "status": "todo"},
   {"slug": "hybrid-meeting-room-audio", "title": "ハイブリッド会議で聞き取りやすくする｜会議室と在宅の混在", "category": "audio", "status": "todo"},
   {"slug": "self-introduction-online", "title": "Web会議での自己紹介｜オンラインで伝わる話し方", "category": "productivity", "status": "todo"},
