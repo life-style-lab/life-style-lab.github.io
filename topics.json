@@ -365,7 +365,7 @@
   {"slug": "monitor-earthquake-safety", "title": "モニター・PCの地震対策｜転倒と落下を防ぐ置き方", "category": "desk", "status": "done"},
   {"slug": "calendar-delegate-sharing", "title": "同僚と予定表を共有する｜Outlook・Googleカレンダーの権限", "category": "productivity", "status": "done"},
   {"slug": "pdf-to-word-convert", "title": "PDFをWordで編集する｜変換とレイアウト崩れの対策", "category": "productivity", "status": "done"},
-  {"slug": "screen-auto-lock", "title": "離席時の画面ロック｜自動ロックと動的ロックの設定", "category": "productivity", "status": "todo"},
+  {"slug": "screen-auto-lock", "title": "離席時の画面ロック｜自動ロックと動的ロックの設定", "category": "productivity", "status": "done"},
   {"slug": "excel-co-authoring", "title": "Excelを複数人で同時に編集する｜共同編集の注意点", "category": "productivity", "status": "todo"},
   {"slug": "bluetooth-multipoint-headphones", "title": "マルチポイント接続｜PCとスマホにイヤホンを同時接続", "category": "audio", "status": "todo"},
   {"slug": "file-extension-show", "title": "ファイルの拡張子を表示する｜種類の見分け方と注意点", "category": "productivity", "status": "todo"},
