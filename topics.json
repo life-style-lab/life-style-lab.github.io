@@ -363,7 +363,7 @@
   {"slug": "phone-as-webcam", "title": "スマホをWebカメラとして使う｜連係カメラと注意点", "category": "lighting", "status": "done"},
   {"slug": "printer-scan-to-pc", "title": "プリンターでスキャンしてPCに取り込む｜設定と保存先", "category": "productivity", "status": "done"},
   {"slug": "monitor-earthquake-safety", "title": "モニター・PCの地震対策｜転倒と落下を防ぐ置き方", "category": "desk", "status": "done"},
-  {"slug": "calendar-delegate-sharing", "title": "同僚と予定表を共有する｜Outlook・Googleカレンダーの権限", "category": "productivity", "status": "todo"},
+  {"slug": "calendar-delegate-sharing", "title": "同僚と予定表を共有する｜Outlook・Googleカレンダーの権限", "category": "productivity", "status": "done"},
   {"slug": "pdf-to-word-convert", "title": "PDFをWordで編集する｜変換とレイアウト崩れの対策", "category": "productivity", "status": "todo"},
   {"slug": "screen-auto-lock", "title": "離席時の画面ロック｜自動ロックと動的ロックの設定", "category": "productivity", "status": "todo"},
   {"slug": "excel-co-authoring", "title": "Excelを複数人で同時に編集する｜共同編集の注意点", "category": "productivity", "status": "todo"},
