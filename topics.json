@@ -370,8 +370,18 @@
   {"slug": "bluetooth-multipoint-headphones", "title": "マルチポイント接続｜PCとスマホにイヤホンを同時接続", "category": "audio", "status": "done"},
   {"slug": "file-extension-show", "title": "ファイルの拡張子を表示する｜種類の見分け方と注意点", "category": "productivity", "status": "done"},
   {"slug": "phone-notifications-on-pc", "title": "スマホの通知をPCで確認する｜スマホ連携の設定", "category": "productivity", "status": "done"},
-  {"slug": "hybrid-meeting-room-audio", "title": "ハイブリッド会議で聞き取りやすくする｜会議室と在宅の混在", "category": "audio", "status": "todo"},
+  {"slug": "hybrid-meeting-room-audio", "title": "ハイブリッド会議で聞き取りやすくする｜会議室と在宅の混在", "category": "audio", "status": "done"},
   {"slug": "self-introduction-online", "title": "Web会議での自己紹介｜オンラインで伝わる話し方", "category": "productivity", "status": "todo"},
   {"slug": "chair-rocking-tilt-lock", "title": "椅子のロッキングの使い方｜硬さ調整と固定のコツ", "category": "desk", "status": "todo"},
-  {"slug": "meeting-facilitation", "title": "Web会議の進行役のコツ｜時間内に終わらせる回し方", "category": "productivity", "status": "todo"}
+  {"slug": "meeting-facilitation", "title": "Web会議の進行役のコツ｜時間内に終わらせる回し方", "category": "productivity", "status": "todo"},
+  {"slug": "meeting-waiting-room", "title": "Web会議の待機室とロビー｜Zoom・Teamsで参加者を入れる設定", "category": "productivity", "status": "todo"},
+  {"slug": "excel-filter-sort", "title": "Excelのフィルターと並べ替え｜表から必要な行だけを見る", "category": "productivity", "status": "todo"},
+  {"slug": "teams-channel-vs-chat", "title": "Teamsのチャットとチャネルの使い分け｜投稿先の決め方", "category": "productivity", "status": "todo"},
+  {"slug": "one-on-one-online", "title": "オンラインの1on1のコツ｜話しやすい場と記録の残し方", "category": "productivity", "status": "todo"},
+  {"slug": "daily-report-writing", "title": "在宅ワークの日報の書き方｜短く伝わるテンプレート", "category": "productivity", "status": "todo"},
+  {"slug": "remote-desktop-connection", "title": "リモートデスクトップで会社のPCを使う｜接続と注意点", "category": "productivity", "status": "todo"},
+  {"slug": "word-table-layout", "title": "Wordで表をきれいに作る｜列幅・罫線・ページまたぎの設定", "category": "productivity", "status": "todo"},
+  {"slug": "handover-document", "title": "休暇前の引き継ぎメモ｜在宅ワークで抜けなく渡す書き方", "category": "productivity", "status": "todo"},
+  {"slug": "task-priority-matrix", "title": "タスクの優先順位の付け方｜緊急度と重要度で整理する", "category": "productivity", "status": "todo"},
+  {"slug": "gantt-chart-schedule", "title": "ガントチャートで予定を管理する｜Excelでの作り方", "category": "productivity", "status": "todo"}
 ]
