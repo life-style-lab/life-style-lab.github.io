@@ -372,7 +372,7 @@
   {"slug": "phone-notifications-on-pc", "title": "スマホの通知をPCで確認する｜スマホ連携の設定", "category": "productivity", "status": "done"},
   {"slug": "hybrid-meeting-room-audio", "title": "ハイブリッド会議で聞き取りやすくする｜会議室と在宅の混在", "category": "audio", "status": "done"},
   {"slug": "self-introduction-online", "title": "Web会議での自己紹介｜オンラインで伝わる話し方", "category": "productivity", "status": "done"},
-  {"slug": "chair-rocking-tilt-lock", "title": "椅子のロッキングの使い方｜硬さ調整と固定のコツ", "category": "desk", "status": "todo"},
+  {"slug": "chair-rocking-tilt-lock", "title": "椅子のロッキングの使い方｜硬さ調整と固定のコツ", "category": "desk", "status": "done"},
   {"slug": "meeting-facilitation", "title": "Web会議の進行役のコツ｜時間内に終わらせる回し方", "category": "productivity", "status": "todo"},
   {"slug": "meeting-waiting-room", "title": "Web会議の待機室とロビー｜Zoom・Teamsで参加者を入れる設定", "category": "productivity", "status": "todo"},
   {"slug": "excel-filter-sort", "title": "Excelのフィルターと並べ替え｜表から必要な行だけを見る", "category": "productivity", "status": "todo"},
