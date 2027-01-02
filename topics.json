@@ -380,8 +380,18 @@
   {"slug": "one-on-one-online", "title": "オンラインの1on1のコツ｜話しやすい場と記録の残し方", "category": "productivity", "status": "done"},
   {"slug": "daily-report-writing", "title": "在宅ワークの日報の書き方｜短く伝わるテンプレート", "category": "productivity", "status": "done"},
   {"slug": "remote-desktop-connection", "title": "リモートデスクトップで会社のPCを使う｜接続と注意点", "category": "productivity", "status": "done"},
-  {"slug": "word-table-layout", "title": "Wordで表をきれいに作る｜列幅・罫線・ページまたぎの設定", "category": "productivity", "status": "todo"},
+  {"slug": "word-table-layout", "title": "Wordで表をきれいに作る｜列幅・罫線・ページまたぎの設定", "category": "productivity", "status": "done"},
   {"slug": "handover-document", "title": "休暇前の引き継ぎメモ｜在宅ワークで抜けなく渡す書き方", "category": "productivity", "status": "todo"},
   {"slug": "task-priority-matrix", "title": "タスクの優先順位の付け方｜緊急度と重要度で整理する", "category": "productivity", "status": "todo"},
-  {"slug": "gantt-chart-schedule", "title": "ガントチャートで予定を管理する｜Excelでの作り方", "category": "productivity", "status": "todo"}
+  {"slug": "gantt-chart-schedule", "title": "ガントチャートで予定を管理する｜Excelでの作り方", "category": "productivity", "status": "todo"},
+  {"slug": "word-styles-headings", "title": "Wordの見出しスタイルと目次｜長い文書を整える", "category": "productivity", "status": "todo"},
+  {"slug": "excel-conditional-formatting", "title": "Excelの条件付き書式｜期限切れや数値を色で目立たせる", "category": "productivity", "status": "todo"},
+  {"slug": "excel-pivot-table", "title": "Excelのピボットテーブル入門｜集計表をすばやく作る", "category": "productivity", "status": "todo"},
+  {"slug": "excel-xlookup", "title": "ExcelのXLOOKUPとVLOOKUP｜別の表から値を探す", "category": "productivity", "status": "todo"},
+  {"slug": "powerpoint-slide-readability", "title": "スライドを読みやすくする｜文字の大きさと配色の目安", "category": "productivity", "status": "todo"},
+  {"slug": "onboarding-remote-new-hire", "title": "在宅での新人の受け入れ｜最初の1週間の準備", "category": "productivity", "status": "todo"},
+  {"slug": "work-from-parents-home", "title": "帰省先でリモートワークするときの準備｜回線と作業場所", "category": "productivity", "status": "todo"},
+  {"slug": "google-docs-offline", "title": "Googleドキュメントをオフラインで使う｜回線がないときの作業", "category": "productivity", "status": "todo"},
+  {"slug": "pdf-form-fill", "title": "PDFの申込書に入力する｜フォームの記入と保存", "category": "productivity", "status": "todo"},
+  {"slug": "word-track-changes-compare", "title": "Wordで2つの文書を比較する｜変更箇所をすばやく確認", "category": "productivity", "status": "todo"}
 ]
